@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-11-30T12:03:16.100160+00:00",
+  "last_run_timestamp": "2026-11-30T12:12:34.509938+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4263,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4265,
+    "last_run_new_notices": 1,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
     "last_run_fetched_ok": 20
@@ -42672,6 +42672,26 @@
       "published_date": "Nov 30, 2026",
       "fingerprint": "f28bedd82a33fb2e21b8601d7396325be5916a808c32bb46298addae810ef245",
       "first_seen": "2026-11-30T12:01:44.071353+00:00",
+      "delivered": true
+    },
+    "ddf258dadfbb37814b4abc6ff64716d12988a05d6bcdb8f49f95664e547725f2": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64080",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "ddf258dadfbb37814b4abc6ff64716d12988a05d6bcdb8f49f95664e547725f2",
+      "first_seen": "2026-11-30T12:11:06.792417+00:00",
+      "delivered": true
+    },
+    "1974aa0fc0de20d1adfc2b92939694c2df46cee6a552f11e20cc3eb119121564": {
+      "website_id": "rbi-opportunities",
+      "org_name": "RBI Opportunities",
+      "title": "Recruitment for the Post of Assistant – Panel Year 2025: Display of Roll Number of Finally Selected Candidates for Appointment in the Bank’s Jaipur Office",
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5230",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "1974aa0fc0de20d1adfc2b92939694c2df46cee6a552f11e20cc3eb119121564",
+      "first_seen": "2026-11-30T12:11:10.411933+00:00",
       "delivered": true
     }
   },
