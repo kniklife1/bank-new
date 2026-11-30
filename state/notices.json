@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-11-30T12:12:34.509938+00:00",
+  "last_run_timestamp": "2026-11-30T12:32:55.078248+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4265,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4267,
+    "last_run_new_notices": 0,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
     "last_run_fetched_ok": 20
@@ -42692,6 +42692,26 @@
       "published_date": "Nov 30, 2026",
       "fingerprint": "1974aa0fc0de20d1adfc2b92939694c2df46cee6a552f11e20cc3eb119121564",
       "first_seen": "2026-11-30T12:11:10.411933+00:00",
+      "delivered": true
+    },
+    "0da79a1af2ef0deb093f55aaf363f6260a070492e8895c84d60e90b68d6e18c3": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64081",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "0da79a1af2ef0deb093f55aaf363f6260a070492e8895c84d60e90b68d6e18c3",
+      "first_seen": "2026-11-30T12:31:34.104994+00:00",
+      "delivered": true
+    },
+    "cb5959d8437b89da6d3d9122a3dd043ee5042e1d205fbcccdf9c88e017b150c3": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64082",
+      "published_date": null,
+      "fingerprint": "cb5959d8437b89da6d3d9122a3dd043ee5042e1d205fbcccdf9c88e017b150c3",
+      "first_seen": "2026-11-30T12:31:34.105134+00:00",
       "delivered": true
     }
   },
