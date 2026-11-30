@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-11-28T12:43:12.941888+00:00",
+  "last_run_timestamp": "2026-11-30T06:33:47.655324+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4249,
+    "total_recorded_notices": 4250,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
-    "last_run_extraction_ok": 19,
+    "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 19
   },
   "notices": {
@@ -42531,6 +42531,16 @@
       "published_date": null,
       "fingerprint": "9804f3e34f5b64d6972514a54fbf3a55cd97b128b8e12a2067979fb14232bfbf",
       "first_seen": "2026-11-28T12:41:02.611266+00:00",
+      "delivered": true
+    },
+    "499bdb140f91cfdd2560f4635e3146b85787e565fe4a2b91acf21a9e28654abe": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI publishes Payment System Report, June 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64069",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "499bdb140f91cfdd2560f4635e3146b85787e565fe4a2b91acf21a9e28654abe",
+      "first_seen": "2026-11-30T06:31:25.292762+00:00",
       "delivered": true
     }
   },
