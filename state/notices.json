@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-11-30T11:42:39.160154+00:00",
+  "last_run_timestamp": "2026-11-30T12:03:16.100160+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4261,
+    "total_recorded_notices": 4263,
     "last_run_new_notices": 0,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
@@ -42652,6 +42652,26 @@
       "published_date": "Nov 30, 2026",
       "fingerprint": "6c48f4292161792308073f0f1968ef40a29373d1e5a376b3ff565334fd2b2697",
       "first_seen": "2026-11-30T11:41:16.155252+00:00",
+      "delivered": true
+    },
+    "e07e0723b93c6f3bf4f5615f40a9a6ba48ca5d4e2972d7f896a7964c9012cb4f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "All-India House Price Index for Q2:2026-27",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64079",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "e07e0723b93c6f3bf4f5615f40a9a6ba48ca5d4e2972d7f896a7964c9012cb4f",
+      "first_seen": "2026-11-30T12:01:44.071067+00:00",
+      "delivered": true
+    },
+    "f28bedd82a33fb2e21b8601d7396325be5916a808c32bb46298addae810ef245": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Financial Action Task Force (FATF) High risk and other monitored jurisdictions – October 28-30, 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64078",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "f28bedd82a33fb2e21b8601d7396325be5916a808c32bb46298addae810ef245",
+      "first_seen": "2026-11-30T12:01:44.071353+00:00",
       "delivered": true
     }
   },
