@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-11-30T10:52:41.232529+00:00",
+  "last_run_timestamp": "2026-11-30T11:32:36.031256+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4254,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4259,
+    "last_run_new_notices": 0,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
     "last_run_fetched_ok": 20
@@ -42582,6 +42582,56 @@
       "published_date": "2026-11-30",
       "fingerprint": "e3ef6a84f36ff69231a601525e7a68a129b832ebece1c4e92fd53369586bfb76",
       "first_seen": "2026-11-30T10:51:50.804235+00:00",
+      "delivered": true
+    },
+    "3e0c52454fcb67a8a7f4001c03455472f8f7adfcb8b7b2cc8c641cf627f1da5b": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Quarterly Basic Statistical Return (BSR)-2 on Deposits with Scheduled Commercial Banks - September 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64071",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "3e0c52454fcb67a8a7f4001c03455472f8f7adfcb8b7b2cc8c641cf627f1da5b",
+      "first_seen": "2026-11-30T11:31:22.853064+00:00",
+      "delivered": true
+    },
+    "52ad96a186c1bd1c995635a6c26e4447da2d264e2fecf435d1a4b19f758651c2": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Quarterly Basic Statistical Return (BSR)-1 on Credit by Scheduled Commercial Banks – September 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64072",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "52ad96a186c1bd1c995635a6c26e4447da2d264e2fecf435d1a4b19f758651c2",
+      "first_seen": "2026-11-30T11:31:22.853226+00:00",
+      "delivered": true
+    },
+    "ba924a78618db755bb756fd0f606e0c1e6477eeca4cf07c779eaed1f5bd46a5a": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Sectoral Deployment of Credit by NBFC – October 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64073",
+      "published_date": "Nov 30, 2026",
+      "fingerprint": "ba924a78618db755bb756fd0f606e0c1e6477eeca4cf07c779eaed1f5bd46a5a",
+      "first_seen": "2026-11-30T11:31:22.853334+00:00",
+      "delivered": true
+    },
+    "81a12ef84dfae05eb55d75446bf6cfe1d51ae7e25f361915ec4f8aad5b69070c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Sectoral Deployment of Bank Credit – October 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64074",
+      "published_date": null,
+      "fingerprint": "81a12ef84dfae05eb55d75446bf6cfe1d51ae7e25f361915ec4f8aad5b69070c",
+      "first_seen": "2026-11-30T11:31:22.853433+00:00",
+      "delivered": true
+    },
+    "fd6618b918945744bbf552b04c76d614a33baeab18ebcbdbb1ef67ad222d8df1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI releases Handbook of Statistics on Indian States, 2025-26",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64075",
+      "published_date": null,
+      "fingerprint": "fd6618b918945744bbf552b04c76d614a33baeab18ebcbdbb1ef67ad222d8df1",
+      "first_seen": "2026-11-30T11:31:22.853541+00:00",
       "delivered": true
     }
   },
