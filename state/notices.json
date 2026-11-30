@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-11-30T15:13:46.525442+00:00",
+  "last_run_timestamp": "2026-11-30T17:12:43.561604+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4275,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4276,
+    "last_run_new_notices": 1,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
     "last_run_fetched_ok": 20
@@ -42792,6 +42792,16 @@
       "published_date": "Nov 30, 2026",
       "fingerprint": "7e455946e99c257a0561d5aa774e15713b19eba0df9501222bcd2ad4a4f9a16d",
       "first_seen": "2026-11-30T15:11:12.829975+00:00",
+      "delivered": true
+    },
+    "14cb5ebb080635c16a357cb3406ceac245374ed941fbeb3db7b75e1cebb0c2a2": {
+      "website_id": "punjab-and-sind-bank",
+      "org_name": "Punjab & Sind Bank",
+      "title": "LATERAL RECRUITMENT OF SPECIALIST OFFICERS IN MMGS-II, MMGS-III AND SMGS-IV ON REGULAR BASIS PDF file download",
+      "url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113022360616677.pdf",
+      "published_date": "2026-11-30",
+      "fingerprint": "14cb5ebb080635c16a357cb3406ceac245374ed941fbeb3db7b75e1cebb0c2a2",
+      "first_seen": "2026-11-30T17:11:46.120504+00:00",
       "delivered": true
     }
   },
