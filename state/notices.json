@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-01T12:05:35.428454+00:00",
+  "last_run_timestamp": "2026-12-01T12:14:43.490215+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4290,
+    "total_recorded_notices": 4291,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
@@ -42943,6 +42943,16 @@
       "published_date": null,
       "fingerprint": "9b729bce8a0c3942317237e88ccfabe483a232f2e6cf608c553dd3f6d3e46d19",
       "first_seen": "2026-12-01T12:01:58.137510+00:00",
+      "delivered": true
+    },
+    "bd1b255130464ca89b34d5e10e89be4121bfb2f968e6d4ea2d956d7759691eac": {
+      "website_id": "sidbi",
+      "org_name": "SIDBI",
+      "title": "Retiree Portal (Opens in new tab)",
+      "url": "https://retireeportal.sidbi.in",
+      "published_date": null,
+      "fingerprint": "bd1b255130464ca89b34d5e10e89be4121bfb2f968e6d4ea2d956d7759691eac",
+      "first_seen": "2026-12-01T12:11:22.294326+00:00",
       "delivered": true
     }
   },
