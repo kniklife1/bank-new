@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-01T05:34:19.779941+00:00",
+  "last_run_timestamp": "2026-12-01T06:54:43.375601+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4279,
+    "total_recorded_notices": 4280,
     "last_run_new_notices": 1,
-    "last_run_errors": 4,
-    "last_run_extraction_ok": 19,
-    "last_run_fetched_ok": 19
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -42833,6 +42833,17 @@
       "fingerprint": "ef2ecdda31b57c7402ae9c14d29b61c1d20d86d2bfca270df98c9770d62a6461",
       "first_seen": "2026-12-01T05:31:21.507884+00:00",
       "delivered": true
+    },
+    "5c6d8c96cca9a71bab8c907e78e9b0fb52eb54debae3219b31112ba7a131bbb3": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
+      "published_date": "01-12-2026",
+      "fingerprint": "5c6d8c96cca9a71bab8c907e78e9b0fb52eb54debae3219b31112ba7a131bbb3",
+      "first_seen": "2026-12-01T06:50:59.298709+00:00",
+      "delivered": true,
+      "content": "GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE (NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
