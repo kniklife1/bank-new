@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-01T09:25:33.334362+00:00",
+  "last_run_timestamp": "2026-12-01T12:05:35.428454+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4282,
+    "total_recorded_notices": 4290,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
@@ -42863,6 +42863,86 @@
       "published_date": "Dec 01, 2026",
       "fingerprint": "1d334a395376509d55279d2f93d917d3bda549c687404cb2500e089aadcb1da7",
       "first_seen": "2026-12-01T09:21:01.943892+00:00",
+      "delivered": true
+    },
+    "d1cbdb28d7203ce207d31734712935a14624af5c7252c36ce463103e3b530d4b": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+      "published_date": "Dec 01, 2026",
+      "fingerprint": "d1cbdb28d7203ce207d31734712935a14624af5c7252c36ce463103e3b530d4b",
+      "first_seen": "2026-12-01T12:01:45.479395+00:00",
+      "delivered": true
+    },
+    "e0322f6e773a5ef57b7f3e6109215115b850340c31439543b909958e0dd5fb1e": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+      "published_date": "Dec 01, 2026",
+      "fingerprint": "e0322f6e773a5ef57b7f3e6109215115b850340c31439543b909958e0dd5fb1e",
+      "first_seen": "2026-12-01T12:01:45.479663+00:00",
+      "delivered": true
+    },
+    "dbf58df7b614f9174445d1aa498dddf412fc41e3ec416062c2a328187c40fd0a": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Processing of Applications Received Under the Citizen’s Charter Status as on November 30, 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64093",
+      "published_date": "November 30, 2026",
+      "fingerprint": "dbf58df7b614f9174445d1aa498dddf412fc41e3ec416062c2a328187c40fd0a",
+      "first_seen": "2026-12-01T12:01:45.479939+00:00",
+      "delivered": true
+    },
+    "fbbf53c2cdd83bd767bc227aca9f0947301cb3cbd2e3d070d92a53cd01407cfa": {
+      "website_id": "sidbi",
+      "org_name": "SIDBI",
+      "title": "Facebook (Opens in new tab)",
+      "url": "https://www.facebook.com/SIDBIOfficial/",
+      "published_date": null,
+      "fingerprint": "fbbf53c2cdd83bd767bc227aca9f0947301cb3cbd2e3d070d92a53cd01407cfa",
+      "first_seen": "2026-12-01T12:01:58.136981+00:00",
+      "delivered": true
+    },
+    "4626e6f10d2f5337fc1b9c3ff1b809fa4995300890d59a444b3f1ff1bbdaa2fb": {
+      "website_id": "sidbi",
+      "org_name": "SIDBI",
+      "title": "X (Twitter) (Opens in new tab)",
+      "url": "https://twitter.com/sidbiofficial",
+      "published_date": null,
+      "fingerprint": "4626e6f10d2f5337fc1b9c3ff1b809fa4995300890d59a444b3f1ff1bbdaa2fb",
+      "first_seen": "2026-12-01T12:01:58.137120+00:00",
+      "delivered": true
+    },
+    "67ab6a50aa7c365ebf17ba2ce27b63af0aee8f552db79df4aee79e2ae890a555": {
+      "website_id": "sidbi",
+      "org_name": "SIDBI",
+      "title": "YouTube (Opens in new tab)",
+      "url": "https://www.youtube.com/channel/UCFp0C2eaU3QQSGbrMK-AU8w",
+      "published_date": null,
+      "fingerprint": "67ab6a50aa7c365ebf17ba2ce27b63af0aee8f552db79df4aee79e2ae890a555",
+      "first_seen": "2026-12-01T12:01:58.137249+00:00",
+      "delivered": true
+    },
+    "bd38945c4f18d1f1e6b211c84a40060370f2a8efae86f159c08ca72a70814e75": {
+      "website_id": "sidbi",
+      "org_name": "SIDBI",
+      "title": "Instagram (Opens in new tab)",
+      "url": "https://www.instagram.com/sidbiofficial/",
+      "published_date": null,
+      "fingerprint": "bd38945c4f18d1f1e6b211c84a40060370f2a8efae86f159c08ca72a70814e75",
+      "first_seen": "2026-12-01T12:01:58.137378+00:00",
+      "delivered": true
+    },
+    "9b729bce8a0c3942317237e88ccfabe483a232f2e6cf608c553dd3f6d3e46d19": {
+      "website_id": "sidbi",
+      "org_name": "SIDBI",
+      "title": "LinkedIn (Opens in new tab)",
+      "url": "https://www.linkedin.com/company/sidbi-small-industries-development-bank-of-india-",
+      "published_date": null,
+      "fingerprint": "9b729bce8a0c3942317237e88ccfabe483a232f2e6cf608c553dd3f6d3e46d19",
+      "first_seen": "2026-12-01T12:01:58.137510+00:00",
       "delivered": true
     }
   },
