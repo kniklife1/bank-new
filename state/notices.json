@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-01T03:32:30.330023+00:00",
+  "last_run_timestamp": "2026-12-01T05:34:19.779941+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4278,
-    "last_run_new_notices": 0,
-    "last_run_errors": 3,
-    "last_run_extraction_ok": 20,
-    "last_run_fetched_ok": 20
+    "total_recorded_notices": 4279,
+    "last_run_new_notices": 1,
+    "last_run_errors": 4,
+    "last_run_extraction_ok": 19,
+    "last_run_fetched_ok": 19
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -42822,6 +42822,16 @@
       "published_date": "Dec 01, 2026",
       "fingerprint": "e5e3e1e1d91d507974181fd28d44122c06191878b44ab3b3e75149d664e646ff",
       "first_seen": "2026-12-01T03:31:17.266117+00:00",
+      "delivered": true
+    },
+    "ef2ecdda31b57c7402ae9c14d29b61c1d20d86d2bfca270df98c9770d62a6461": {
+      "website_id": "rbi-opportunities",
+      "org_name": "RBI Opportunities",
+      "title": "Engagement of Part-time Bank’s Medical Consultant on Contract Basis with Fixed Hourly Remuneration at Reserve Bank of India, Aizawl",
+      "url": "https://opportunities.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5234",
+      "published_date": "Dec 01, 2026",
+      "fingerprint": "ef2ecdda31b57c7402ae9c14d29b61c1d20d86d2bfca270df98c9770d62a6461",
+      "first_seen": "2026-12-01T05:31:21.507884+00:00",
       "delivered": true
     }
   },
