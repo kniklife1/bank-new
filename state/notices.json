@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-01T08:14:54.816499+00:00",
+  "last_run_timestamp": "2026-12-01T09:25:33.334362+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4281,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4282,
+    "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
@@ -42853,6 +42853,16 @@
       "published_date": "2026-12-01",
       "fingerprint": "f04ff1bc23fa3d6c0736394f3be914da67ee050ae7a7685749144cd94cd842f6",
       "first_seen": "2026-12-01T08:12:47.113099+00:00",
+      "delivered": true
+    },
+    "1d334a395376509d55279d2f93d917d3bda549c687404cb2500e089aadcb1da7": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI – Digital Payments Index for March 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+      "published_date": "Dec 01, 2026",
+      "fingerprint": "1d334a395376509d55279d2f93d917d3bda549c687404cb2500e089aadcb1da7",
+      "first_seen": "2026-12-01T09:21:01.943892+00:00",
       "delivered": true
     }
   },
