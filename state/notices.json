@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-02T06:33:55.444510+00:00",
+  "last_run_timestamp": "2026-12-02T08:34:04.798889+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4292,
-    "last_run_new_notices": 0,
-    "last_run_errors": 4,
-    "last_run_extraction_ok": 19,
-    "last_run_fetched_ok": 19
+    "total_recorded_notices": 4293,
+    "last_run_new_notices": 1,
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -42963,6 +42963,16 @@
       "published_date": "Dec 02, 2026",
       "fingerprint": "9e0fb3d4de702dd0469ae69de267b0db2c170a5d6d87aa618ea94af82a641274",
       "first_seen": "2026-12-02T06:31:22.602218+00:00",
+      "delivered": true
+    },
+    "e679af16916b2ab54b5fc8b1bfb81f84e5acfbbab0af61ea3d2b7b6387438c53": {
+      "website_id": "idbi-bank",
+      "org_name": "IDBI Bank",
+      "title": "Corrigendum_Extension of Time_EOI_Appointment of Statutory Auditors",
+      "url": "https://www.idbi.bank.in/pdf/Corrigendum_Extension-of-Time_EOI_Appointment-of-Statutory-Auditors.pdf",
+      "published_date": null,
+      "fingerprint": "e679af16916b2ab54b5fc8b1bfb81f84e5acfbbab0af61ea3d2b7b6387438c53",
+      "first_seen": "2026-12-02T08:33:18.054712+00:00",
       "delivered": true
     }
   },
