@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-03T12:03:12.221981+00:00",
+  "last_run_timestamp": "2026-12-03T13:12:45.606396+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4300,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4301,
+    "last_run_new_notices": 0,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
     "last_run_fetched_ok": 20
@@ -43043,6 +43043,16 @@
       "published_date": "Dec 03, 2026",
       "fingerprint": "8d59a95ed92a2a2bf0fdee0658f833655255de78de84275f301d35be9ed9a8cc",
       "first_seen": "2026-12-03T12:01:49.192948+00:00",
+      "delivered": true
+    },
+    "8dbec0045e836d282376e8cf8f1f5037d359d9c1d06444963ce8a9de5c4df8f3": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+      "published_date": "Dec 03, 2026",
+      "fingerprint": "8dbec0045e836d282376e8cf8f1f5037d359d9c1d06444963ce8a9de5c4df8f3",
+      "first_seen": "2026-12-03T13:11:08.063354+00:00",
       "delivered": true
     }
   },
