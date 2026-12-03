@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-03T06:52:32.167983+00:00",
+  "last_run_timestamp": "2026-12-03T07:13:04.012787+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4298,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4299,
+    "last_run_new_notices": 1,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
     "last_run_fetched_ok": 20
@@ -43023,6 +43023,16 @@
       "published_date": "Dec 03, 2026",
       "fingerprint": "578d282e59b10c673cd436ed6a324b809cb784456d44b185ea8862ca730a2eb4",
       "first_seen": "2026-12-03T06:51:04.098741+00:00",
+      "delivered": true
+    },
+    "473ba3f39064a456fcea3e7c398c30d6c36363bc24a0063f96f10798d95898c6": {
+      "website_id": "gic-re",
+      "org_name": "General Insurance Corporation (GIC Re)",
+      "title": "Appointment of Full-Time Appointed Actuary (Non-Life Reinsurance Business) on Fixed Term (Contract Basis) – Notification dated 02-Dec-2026",
+      "url": "https://www.gicre.in/en/images/2026/Detailed_Advertisement_-_Appointment_of_AA_-English_2026.pdf",
+      "published_date": "02-Dec-2026",
+      "fingerprint": "473ba3f39064a456fcea3e7c398c30d6c36363bc24a0063f96f10798d95898c6",
+      "first_seen": "2026-12-03T07:12:58.197986+00:00",
       "delivered": true
     }
   },
