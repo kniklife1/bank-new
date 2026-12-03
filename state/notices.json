@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-03T13:32:38.285439+00:00",
+  "last_run_timestamp": "2026-12-03T14:22:19.959289+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4302,
+    "total_recorded_notices": 4304,
     "last_run_new_notices": 0,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
@@ -43063,6 +43063,26 @@
       "published_date": "Dec 03, 2026",
       "fingerprint": "a3818a2ed9924216a24b036f0c1b4d623eeeef4ec17841433acefda6941b80a0",
       "first_seen": "2026-12-03T13:31:24.741642+00:00",
+      "delivered": true
+    },
+    "409450c87ee058600176956ab94ff6d96fb29449e652ae498a7ad1f08174de3f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "published_date": "Dec 03, 2026",
+      "fingerprint": "409450c87ee058600176956ab94ff6d96fb29449e652ae498a7ad1f08174de3f",
+      "first_seen": "2026-12-03T14:21:09.746404+00:00",
+      "delivered": true
+    },
+    "02fd4891594bc12e4e7c86ce254aa11a2169d00b63abda402632077543c83733": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13773&Mode=0",
+      "published_date": "Dec 03, 2026",
+      "fingerprint": "02fd4891594bc12e4e7c86ce254aa11a2169d00b63abda402632077543c83733",
+      "first_seen": "2026-12-03T14:21:09.746684+00:00",
       "delivered": true
     }
   },
