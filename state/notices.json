@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-03T07:13:04.012787+00:00",
+  "last_run_timestamp": "2026-12-03T12:03:12.221981+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4299,
+    "total_recorded_notices": 4300,
     "last_run_new_notices": 1,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
@@ -43033,6 +43033,16 @@
       "published_date": "02-Dec-2026",
       "fingerprint": "473ba3f39064a456fcea3e7c398c30d6c36363bc24a0063f96f10798d95898c6",
       "first_seen": "2026-12-03T07:12:58.197986+00:00",
+      "delivered": true
+    },
+    "8d59a95ed92a2a2bf0fdee0658f833655255de78de84275f301d35be9ed9a8cc": {
+      "website_id": "rbi-opportunities",
+      "org_name": "RBI Opportunities",
+      "title": "Recruitment of Office Attendants in Reserve Bank of India - PY 2025: Display of Roll Numbers of Finally Selected Candidates for Appointment in the Bank’s Bengaluru Office",
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5239",
+      "published_date": "Dec 03, 2026",
+      "fingerprint": "8d59a95ed92a2a2bf0fdee0658f833655255de78de84275f301d35be9ed9a8cc",
+      "first_seen": "2026-12-03T12:01:49.192948+00:00",
       "delivered": true
     }
   },
