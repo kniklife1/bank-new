@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-04T13:42:31.905561+00:00",
+  "last_run_timestamp": "2026-12-04T13:52:53.350031+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4312,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4315,
+    "last_run_new_notices": 1,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43163,6 +43163,36 @@
       "published_date": "Dec 04, 2026",
       "fingerprint": "8869de6d71ec3c9a146d8730cb4c923ae728d7cf6c535cb364e9197548cf3d1e",
       "first_seen": "2026-12-04T13:41:06.321837+00:00",
+      "delivered": true
+    },
+    "919412b0c53120be081493b5282c3a87e50d19e7d6368e1fcbb13ee217d9a7da": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+      "published_date": "Dec 04, 2026",
+      "fingerprint": "919412b0c53120be081493b5282c3a87e50d19e7d6368e1fcbb13ee217d9a7da",
+      "first_seen": "2026-12-04T13:51:03.695043+00:00",
+      "delivered": true
+    },
+    "c536b4322a5ffd9aa2668eb4d2085f3615993d4b3d55c5ac061795564b463c91": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64130",
+      "published_date": "Dec 04, 2026",
+      "fingerprint": "c536b4322a5ffd9aa2668eb4d2085f3615993d4b3d55c5ac061795564b463c91",
+      "first_seen": "2026-12-04T13:51:03.695336+00:00",
+      "delivered": true
+    },
+    "1ee30e81272977e2e2ea8f10cdd0302ab48cb7f0bcf8ad64fd11527965c02773": {
+      "website_id": "exim-bank",
+      "org_name": "EXIM Bank",
+      "title": "ADDENDUM (2) TO ADVERTISEMENT NO. HRM/MT/M/2026-27/05",
+      "url": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%282%29.pdf",
+      "published_date": null,
+      "fingerprint": "1ee30e81272977e2e2ea8f10cdd0302ab48cb7f0bcf8ad64fd11527965c02773",
+      "first_seen": "2026-12-04T13:52:06.298392+00:00",
       "delivered": true
     }
   },
