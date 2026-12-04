@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-04T14:12:32.790541+00:00",
+  "last_run_timestamp": "2026-12-04T15:03:48.907069+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4318,
-    "last_run_new_notices": 3,
+    "total_recorded_notices": 4322,
+    "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43227,6 +43227,46 @@
       "first_seen": "2026-12-04T14:10:57.258344+00:00",
       "delivered": true,
       "content": "REGIONAL HEAD (RH) – INTERVIEW SCHEDULE(NEW)"
+    },
+    "5d01332fcd676af903ff2fd1b651c585d46a6a0a0a1dc281d80ff658901faa09": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "Ayushman_Bharat_Health_Account",
+      "url": "https://www.newindia.co.in/portal/abha",
+      "published_date": null,
+      "fingerprint": "5d01332fcd676af903ff2fd1b651c585d46a6a0a0a1dc281d80ff658901faa09",
+      "first_seen": "2026-12-04T15:02:39.548306+00:00",
+      "delivered": true
+    },
+    "1ae18eeb0ffd455afb1d7a30f3d7b78704e828e1f1ad0e2316e61af9e371562e": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "Intermediary_Login",
+      "url": "https://web.newindia.co.in/NIABancsPortal/IntermediaryLogin.html",
+      "published_date": null,
+      "fingerprint": "1ae18eeb0ffd455afb1d7a30f3d7b78704e828e1f1ad0e2316e61af9e371562e",
+      "first_seen": "2026-12-04T15:02:39.589112+00:00",
+      "delivered": true
+    },
+    "b93c8b67d5b6cb0ffa8aa757fdc76a5d7886cd892b8ace50efcd06a00a1f5c98": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "Right_To_Information",
+      "url": "https://www.newindia.co.in/right-to-information",
+      "published_date": null,
+      "fingerprint": "b93c8b67d5b6cb0ffa8aa757fdc76a5d7886cd892b8ace50efcd06a00a1f5c98",
+      "first_seen": "2026-12-04T15:02:39.589203+00:00",
+      "delivered": true
+    },
+    "c77ae1102806418642d05e29691a6c65495f9414e9c294b7be536751946dba36": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "Terms_and_Conditions",
+      "url": "https://www.newindia.co.in/terms-and-conditions",
+      "published_date": null,
+      "fingerprint": "c77ae1102806418642d05e29691a6c65495f9414e9c294b7be536751946dba36",
+      "first_seen": "2026-12-04T15:02:39.589254+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
