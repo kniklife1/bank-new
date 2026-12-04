@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-04T13:52:53.350031+00:00",
+  "last_run_timestamp": "2026-12-04T14:12:32.790541+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4315,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4318,
+    "last_run_new_notices": 3,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43194,6 +43194,39 @@
       "fingerprint": "1ee30e81272977e2e2ea8f10cdd0302ab48cb7f0bcf8ad64fd11527965c02773",
       "first_seen": "2026-12-04T13:52:06.298392+00:00",
       "delivered": true
+    },
+    "34a0bdaf6f291c326e2082633efc66bdb322af9ff85cc4c65a57fe4e00269763": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "INVESTMENT SPECIALIST (IS) – INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
+      "published_date": "04-12-2026",
+      "fingerprint": "34a0bdaf6f291c326e2082633efc66bdb322af9ff85cc4c65a57fe4e00269763",
+      "first_seen": "2026-12-04T14:10:57.258126+00:00",
+      "delivered": true,
+      "content": "INVESTMENT SPECIALIST (IS) – INTERVIEW SCHEDULE (NEW)"
+    },
+    "98a1f64604bdae41f8a616d6d55022f95ef2e1b1f6fef979b12b67e63a842bf1": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "INVESTMENT OFFICER (IO) – INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934",
+      "published_date": "04-12-2026",
+      "fingerprint": "98a1f64604bdae41f8a616d6d55022f95ef2e1b1f6fef979b12b67e63a842bf1",
+      "first_seen": "2026-12-04T14:10:57.258236+00:00",
+      "delivered": true,
+      "content": "INVESTMENT OFFICER (IO) – INTERVIEW SCHEDULE (NEW)"
+    },
+    "3f0b46a6ed21e6dd466d256b388995eaab4197ef413775f1cc8677d0d9805f0d": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "REGIONAL HEAD (RH) – INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
+      "published_date": "04-12-2026",
+      "fingerprint": "3f0b46a6ed21e6dd466d256b388995eaab4197ef413775f1cc8677d0d9805f0d",
+      "first_seen": "2026-12-04T14:10:57.258344+00:00",
+      "delivered": true,
+      "content": "REGIONAL HEAD (RH) – INTERVIEW SCHEDULE(NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
