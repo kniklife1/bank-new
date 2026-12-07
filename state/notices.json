@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-04T15:03:48.907069+00:00",
+  "last_run_timestamp": "2026-12-07T09:32:53.932163+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4322,
+    "total_recorded_notices": 4323,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43266,6 +43266,16 @@
       "published_date": null,
       "fingerprint": "c77ae1102806418642d05e29691a6c65495f9414e9c294b7be536751946dba36",
       "first_seen": "2026-12-04T15:02:39.589254+00:00",
+      "delivered": true
+    },
+    "429c6c2bd4239fe49e1d74bf449f797355fd490ecd04a3cd24e6f5addea8aaf8": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+      "published_date": "Dec 07, 2026",
+      "fingerprint": "429c6c2bd4239fe49e1d74bf449f797355fd490ecd04a3cd24e6f5addea8aaf8",
+      "first_seen": "2026-12-07T09:31:22.917655+00:00",
       "delivered": true
     }
   },
