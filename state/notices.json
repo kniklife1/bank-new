@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-07T12:12:50.983333+00:00",
+  "last_run_timestamp": "2026-12-08T10:03:09.745907+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4326,
+    "total_recorded_notices": 4327,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43306,6 +43306,16 @@
       "published_date": "Dec 07, 2026",
       "fingerprint": "199b57d1e14205c1a087ebe6aa0b8e9b744a954435ff46764e29367ea64dbaa2",
       "first_seen": "2026-12-07T12:11:00.601182+00:00",
+      "delivered": true
+    },
+    "6a37f4b3ddc5ce8ccbb225c960a9a324d1b2aaf78ee1d57b8ca42a38cf28fe48": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Mogaveera Co-operative Bank Ltd., Bombay – Extension of Period",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64149",
+      "published_date": "Dec 08, 2026",
+      "fingerprint": "6a37f4b3ddc5ce8ccbb225c960a9a324d1b2aaf78ee1d57b8ca42a38cf28fe48",
+      "first_seen": "2026-12-08T10:01:36.527326+00:00",
       "delivered": true
     }
   },
