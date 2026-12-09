@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-08T10:43:05.244562+00:00",
+  "last_run_timestamp": "2026-12-09T06:03:27.948362+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4328,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4330,
+    "last_run_new_notices": 2,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43327,6 +43327,28 @@
       "fingerprint": "8b8dfd1f0a99c40cbd3e738a7d5545008a753e926d0a2ef3ad88729405bd6ebd",
       "first_seen": "2026-12-08T10:41:08.800623+00:00",
       "delivered": true
+    },
+    "2f7026b179f7b198dcc48d53007a2c82fc2b0ae9bc7249f4d66103fc8e5ed9c6": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "LIST OF CANDIDATES PROVISIONALLY SELECTED - Zonal Head (Retail)",
+      "url": "https://sbi.co.in/documents/77530/57941334/09122026_SCO_23_ZH_Select+List.pdf/5dc78fa3-b3fa-a400-16ac-4ac2a6660b69?t=1796795637362",
+      "published_date": "09-12-2026",
+      "fingerprint": "2f7026b179f7b198dcc48d53007a2c82fc2b0ae9bc7249f4d66103fc8e5ed9c6",
+      "first_seen": "2026-12-09T06:01:35.392222+00:00",
+      "delivered": true,
+      "content": "LIST OF CANDIDATES PROVISIONALLY SELECTED - Zonal Head (Retail)(NEW)"
+    },
+    "c258cca120539cb4f5a548a81f8119664e6cf8f72eedee4c3bb7611492147cf5": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "LIST OF CANDIDATES PROVISIONALLY SELECTED - DY. CHIEF TECHNOLOGY OFFICER (ENTERPRISE ARCHITECTURE)",
+      "url": "https://sbi.co.in/documents/77530/57941334/09122026_SCO_13_Select+List_DYCTO.pdf/36ea65f3-1f32-2078-8452-302391f41eaa?t=1796795512891",
+      "published_date": "09-12-2026",
+      "fingerprint": "c258cca120539cb4f5a548a81f8119664e6cf8f72eedee4c3bb7611492147cf5",
+      "first_seen": "2026-12-09T06:01:35.394936+00:00",
+      "delivered": true,
+      "content": "LIST OF CANDIDATES PROVISIONALLY SELECTED - DY. CHIEF TECHNOLOGY OFFICER (ENTERPRISE ARCHITECTURE) (NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
