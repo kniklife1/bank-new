@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-09T06:43:23.757487+00:00",
+  "last_run_timestamp": "2026-12-09T07:42:48.147000+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4331,
+    "total_recorded_notices": 4332,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43358,6 +43358,16 @@
       "published_date": "Dec 09, 2026",
       "fingerprint": "31b6623983c28bdfdc802e2a8b17896dc5eb3b1ab5fa705b5bfccb854e1fc070",
       "first_seen": "2026-12-09T06:41:04.114543+00:00",
+      "delivered": true
+    },
+    "45cdd6ec970144a499a9cda42cbfb4e37fac7433571e41bff1038b768b5d6042": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+      "published_date": "Dec 09, 2026",
+      "fingerprint": "45cdd6ec970144a499a9cda42cbfb4e37fac7433571e41bff1038b768b5d6042",
+      "first_seen": "2026-12-09T07:41:03.751846+00:00",
       "delivered": true
     }
   },
