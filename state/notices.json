@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-09T13:13:05.063994+00:00",
+  "last_run_timestamp": "2026-12-10T06:13:42.863832+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4337,
+    "total_recorded_notices": 4338,
     "last_run_new_notices": 0,
-    "last_run_errors": 4,
-    "last_run_extraction_ok": 19,
-    "last_run_fetched_ok": 19
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -43418,6 +43418,16 @@
       "published_date": "Dec 09, 2026",
       "fingerprint": "40cffcdc7ef734db4ffae709f7b06a66a00424e419d3af4c26af8ccae1b2b541",
       "first_seen": "2026-12-09T13:11:06.215137+00:00",
+      "delivered": true
+    },
+    "ef6c04c11f1bac1c70f8bbeb9cc47bab1aa7709f7216111d079bfd226039ad49": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13781&Mode=0",
+      "published_date": "Dec 10, 2026",
+      "fingerprint": "ef6c04c11f1bac1c70f8bbeb9cc47bab1aa7709f7216111d079bfd226039ad49",
+      "first_seen": "2026-12-10T06:11:02.982377+00:00",
       "delivered": true
     }
   },
