@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-10T12:33:01.846801+00:00",
+  "last_run_timestamp": "2026-12-10T15:03:17.644477+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4349,
+    "total_recorded_notices": 4350,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43540,6 +43540,16 @@
       "published_date": "Dec 10, 2026",
       "fingerprint": "bd543567b722c3bfcfb30a341444e046da13c4f38f988415c1e295cb6697c407",
       "first_seen": "2026-12-10T12:31:27.167545+00:00",
+      "delivered": true
+    },
+    "c37888c2f0100acb8e9d8aa83da1429621e46bf2d403399259f4bfc01b8c8392": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "published_date": "Dec 10, 2026",
+      "fingerprint": "c37888c2f0100acb8e9d8aa83da1429621e46bf2d403399259f4bfc01b8c8392",
+      "first_seen": "2026-12-10T15:01:49.638434+00:00",
       "delivered": true
     }
   },
