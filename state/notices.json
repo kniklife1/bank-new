@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-10T06:33:48.997329+00:00",
+  "last_run_timestamp": "2026-12-10T08:52:27.316571+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4342,
-    "last_run_new_notices": 0,
-    "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
-    "last_run_fetched_ok": 18
+    "total_recorded_notices": 4344,
+    "last_run_new_notices": 2,
+    "last_run_errors": 4,
+    "last_run_extraction_ok": 19,
+    "last_run_fetched_ok": 19
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -43469,6 +43469,28 @@
       "fingerprint": "42dff423d543a7b351bc80229d830538fe6311d93024899eaed043df47ff087b",
       "first_seen": "2026-12-10T06:31:22.637521+00:00",
       "delivered": true
+    },
+    "6708c87e0821f2708099f9369881851103d8392673dc590785f80f8b3c158ffc": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+      "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+      "published_date": "10.12.2026",
+      "fingerprint": "6708c87e0821f2708099f9369881851103d8392673dc590785f80f8b3c158ffc",
+      "first_seen": "2026-12-10T08:51:01.833568+00:00",
+      "delivered": true,
+      "content": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW) (NEW)"
+    },
+    "55ee1d74aa593e2da23920b7bedcfed0814c1b06a4735f19a5b963b62138e5d3": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "DOWNLOAD CALL LETTER FOR INTERVIEW",
+      "url": "http://ibpsreg.ibps.in/sbiscojun26/intclea_dece26/login.php?appid=7cf0b1f5e3a4635ac910a7b9a527d739",
+      "published_date": null,
+      "fingerprint": "55ee1d74aa593e2da23920b7bedcfed0814c1b06a4735f19a5b963b62138e5d3",
+      "first_seen": "2026-12-10T08:51:01.846003+00:00",
+      "delivered": true,
+      "content": "DOWNLOAD CALL LETTER FOR INTERVIEW(NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
