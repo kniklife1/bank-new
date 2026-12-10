@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-10T12:03:07.068827+00:00",
+  "last_run_timestamp": "2026-12-10T12:33:01.846801+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4348,
+    "total_recorded_notices": 4349,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43530,6 +43530,16 @@
       "published_date": "Dec 10, 2026",
       "fingerprint": "71373424bd4a3cd2f033603accd0d61441344e9fb6d72f1859c1e11d6ce87969",
       "first_seen": "2026-12-10T12:01:37.824543+00:00",
+      "delivered": true
+    },
+    "bd543567b722c3bfcfb30a341444e046da13c4f38f988415c1e295cb6697c407": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Final Directions on Concentration Norms of RCBs",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+      "published_date": "Dec 10, 2026",
+      "fingerprint": "bd543567b722c3bfcfb30a341444e046da13c4f38f988415c1e295cb6697c407",
+      "first_seen": "2026-12-10T12:31:27.167545+00:00",
       "delivered": true
     }
   },
