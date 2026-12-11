@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-11T12:54:56.976217+00:00",
+  "last_run_timestamp": "2026-12-11T13:25:24.668770+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4370,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4371,
+    "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43753,6 +43753,16 @@
       "first_seen": "2026-12-11T12:53:34.246894+00:00",
       "delivered": true,
       "content": "RELATIONSHIP MANAGER-TEAM LEAD – INTERVIEW SCHEDULE(NEW)"
+    },
+    "c6f7214c47c233e2489711fad38a1ed0142144ddd80db2caa8e157dca3b8c97d": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "LIST OF PROVISIONALLY SELECTED CANDIDATES FOR PRE-EMPLOYMENT MEDICAL EXAMINATION AO DR 2025 SECOND CONTINGENCY LIST",
+      "url": "https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/RECRUITMENT OF ADMINISTRATIVE OFFICERS 2025/PEMT_Schedule_2025_Second_Contingency_List.pdf",
+      "published_date": null,
+      "fingerprint": "c6f7214c47c233e2489711fad38a1ed0142144ddd80db2caa8e157dca3b8c97d",
+      "first_seen": "2026-12-11T13:25:13.484560+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
