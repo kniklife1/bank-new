@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-11T05:42:24.310733+00:00",
+  "last_run_timestamp": "2026-12-11T12:12:51.180506+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4353,
+    "total_recorded_notices": 4356,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43580,6 +43580,36 @@
       "published_date": "Dec 11, 2026",
       "fingerprint": "98b5faeb355c79909eccce4a67676fb0aedf245319f265f9aef62902be31bef0",
       "first_seen": "2026-12-11T05:41:12.232774+00:00",
+      "delivered": true
+    },
+    "e48f24475abffb2f3b80995e8978279f5a159bd8c1c54b7d8b4d9cb8b230ae4c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+      "published_date": "Dec 11, 2026",
+      "fingerprint": "e48f24475abffb2f3b80995e8978279f5a159bd8c1c54b7d8b4d9cb8b230ae4c",
+      "first_seen": "2026-12-11T12:11:07.610797+00:00",
+      "delivered": true
+    },
+    "4ec8873369da6b5c96ddc0728ef7b76a6b1f9d60009d813b1d60e9684dc09a65": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+      "published_date": "Dec 11, 2026",
+      "fingerprint": "4ec8873369da6b5c96ddc0728ef7b76a6b1f9d60009d813b1d60e9684dc09a65",
+      "first_seen": "2026-12-11T12:11:07.610979+00:00",
+      "delivered": true
+    },
+    "5105695bbbb1301d9c59ceba1b19972b31d2c6b55aee1b31505d6f39e3ec4401": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+      "published_date": "Dec 11, 2026",
+      "fingerprint": "5105695bbbb1301d9c59ceba1b19972b31d2c6b55aee1b31505d6f39e3ec4401",
+      "first_seen": "2026-12-11T12:11:07.611149+00:00",
       "delivered": true
     }
   },
