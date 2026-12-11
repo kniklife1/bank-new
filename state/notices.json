@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-11T12:12:51.180506+00:00",
+  "last_run_timestamp": "2026-12-11T12:23:22.613568+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4356,
+    "total_recorded_notices": 4358,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43610,6 +43610,26 @@
       "published_date": "Dec 11, 2026",
       "fingerprint": "5105695bbbb1301d9c59ceba1b19972b31d2c6b55aee1b31505d6f39e3ec4401",
       "first_seen": "2026-12-11T12:11:07.611149+00:00",
+      "delivered": true
+    },
+    "ac6f8a3656aefed70d5af5d8790ba7d3aedad13e33094670da2d5315c3569147": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+      "published_date": "Dec 11, 2026",
+      "fingerprint": "ac6f8a3656aefed70d5af5d8790ba7d3aedad13e33094670da2d5315c3569147",
+      "first_seen": "2026-12-11T12:21:48.822791+00:00",
+      "delivered": true
+    },
+    "2ade52050295b16bf9596a639764cd46e9e346f550417fee07c9fdd5df63c0c1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI cancels Certificate of Registration of 36 NBFCs",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+      "published_date": "Dec 11, 2026",
+      "fingerprint": "2ade52050295b16bf9596a639764cd46e9e346f550417fee07c9fdd5df63c0c1",
+      "first_seen": "2026-12-11T12:21:48.822911+00:00",
       "delivered": true
     }
   },
