@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-11T12:23:22.613568+00:00",
+  "last_run_timestamp": "2026-12-11T12:34:25.791804+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4358,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4368,
+    "last_run_new_notices": 9,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43630,6 +43630,107 @@
       "published_date": "Dec 11, 2026",
       "fingerprint": "2ade52050295b16bf9596a639764cd46e9e346f550417fee07c9fdd5df63c0c1",
       "first_seen": "2026-12-11T12:21:48.822911+00:00",
+      "delivered": true
+    },
+    "2f96f0e0d8e5ffd90def5870f5423eac63c92e4318129012c5ca47f4204efb5e": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+      "published_date": "Dec 11, 2026",
+      "fingerprint": "2f96f0e0d8e5ffd90def5870f5423eac63c92e4318129012c5ca47f4204efb5e",
+      "first_seen": "2026-12-11T12:32:47.665941+00:00",
+      "delivered": true
+    },
+    "bc6b3e397fb675fc43314c082ec865f570e90d71f2a273a136dbeee9d68ef6f4": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "Interview Call Letter for CRP-PO/MTs-XVI",
+      "url": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "published_date": "02 Dec, 2026",
+      "fingerprint": "bc6b3e397fb675fc43314c082ec865f570e90d71f2a273a136dbeee9d68ef6f4",
+      "first_seen": "2026-12-11T12:32:42.951018+00:00",
+      "delivered": true,
+      "content": "CRP-PO/MTs-XVI Posted on 02 Dec, 2026 Interview Call Letter for CRP-PO/MTs-XVI"
+    },
+    "82866228931701af0ced1076765019df62f0a5b593115c7ef7c18db6db69b9d2": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "url": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "published_date": "05-Dec-2026",
+      "fingerprint": "82866228931701af0ced1076765019df62f0a5b593115c7ef7c18db6db69b9d2",
+      "first_seen": "2026-12-11T12:32:42.951136+00:00",
+      "delivered": true
+    },
+    "c8fd04309a62f5d388823885db2c6ef69953adf4b8b2c1d2844dff1027715169": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "published_date": "05-Dec-2026",
+      "fingerprint": "c8fd04309a62f5d388823885db2c6ef69953adf4b8b2c1d2844dff1027715169",
+      "first_seen": "2026-12-11T12:32:42.951233+00:00",
+      "delivered": true
+    },
+    "3efb7cc501023bfcb7e9a4af736d45574fd52ec535a0f1a70d90d8eea90958c2": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "published_date": "05-Dec-2026",
+      "fingerprint": "3efb7cc501023bfcb7e9a4af736d45574fd52ec535a0f1a70d90d8eea90958c2",
+      "first_seen": "2026-12-11T12:32:42.951322+00:00",
+      "delivered": true
+    },
+    "37fdc93d05a08b7120bfef7373fa009a60ad227864e4005d7dfe8a9597d18367": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+      "url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "published_date": "04-Dec-2026",
+      "fingerprint": "37fdc93d05a08b7120bfef7373fa009a60ad227864e4005d7dfe8a9597d18367",
+      "first_seen": "2026-12-11T12:32:42.951414+00:00",
+      "delivered": true
+    },
+    "2b7d9f68a5da61c8420cd7e326ac8ff04813710621fd0134437cacf763759d32": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+      "url": "https://ibpsreg.ibps.in/psbltoct26/",
+      "published_date": "01-Dec-2026",
+      "fingerprint": "2b7d9f68a5da61c8420cd7e326ac8ff04813710621fd0134437cacf763759d32",
+      "first_seen": "2026-12-11T12:32:42.951512+00:00",
+      "delivered": true
+    },
+    "d1a5a8be3bc35bbdb1a3283973ef66f0a600153054fb02bc1094cb20c6dc452f": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+      "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+      "published_date": "30-Nov-2026",
+      "fingerprint": "d1a5a8be3bc35bbdb1a3283973ef66f0a600153054fb02bc1094cb20c6dc452f",
+      "first_seen": "2026-12-11T12:32:42.951617+00:00",
+      "delivered": true
+    },
+    "f6e1b99fabfcfad713cfbabadd1abeba02a4c88870a028c29148bad311b12bb4": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
+      "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
+      "published_date": "27-Nov-2026",
+      "fingerprint": "f6e1b99fabfcfad713cfbabadd1abeba02a4c88870a028c29148bad311b12bb4",
+      "first_seen": "2026-12-11T12:32:42.951736+00:00",
+      "delivered": true
+    },
+    "b2c2f3700692f2d299b955706a0487a1675a3e92fdcfd8fd5b7adb0af6255353": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+      "url": "https://ibpsreg.ibps.in/sidbimay26/",
+      "published_date": "21-Nov-2026",
+      "fingerprint": "b2c2f3700692f2d299b955706a0487a1675a3e92fdcfd8fd5b7adb0af6255353",
+      "first_seen": "2026-12-11T12:32:42.951942+00:00",
       "delivered": true
     }
   },
