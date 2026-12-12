@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-11T13:25:24.668770+00:00",
+  "last_run_timestamp": "2026-12-12T05:13:09.635745+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4371,
+    "total_recorded_notices": 4372,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43762,6 +43762,16 @@
       "published_date": null,
       "fingerprint": "c6f7214c47c233e2489711fad38a1ed0142144ddd80db2caa8e157dca3b8c97d",
       "first_seen": "2026-12-11T13:25:13.484560+00:00",
+      "delivered": true
+    },
+    "e2ff22400e6e2efa39b4f613283e0d55717fa16d8f80d3dad01b5e1348228de9": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "पूर्व-नियोजन चिकित्सा परीक्षण हेतु प्रशासनिक अधिकारी (सीधी भर्ती) – 2025 की द्वितीय प्रतीक्षा सूची के अंतर्गत अनंतिम रूप से चयनित अभ्यर्थियों की सूची",
+      "url": "https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/RECRUITMENT OF ADMINISTRATIVE OFFICERS 2025/Hindi_draft_PEMT_Schedule_2025_Second_Contingency_List.pdf",
+      "published_date": null,
+      "fingerprint": "e2ff22400e6e2efa39b4f613283e0d55717fa16d8f80d3dad01b5e1348228de9",
+      "first_seen": "2026-12-12T05:12:24.246297+00:00",
       "delivered": true
     }
   },
