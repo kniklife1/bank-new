@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-12T05:13:09.635745+00:00",
+  "last_run_timestamp": "2026-12-12T06:52:20.368726+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4372,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4373,
+    "last_run_new_notices": 1,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43772,6 +43772,16 @@
       "published_date": null,
       "fingerprint": "e2ff22400e6e2efa39b4f613283e0d55717fa16d8f80d3dad01b5e1348228de9",
       "first_seen": "2026-12-12T05:12:24.246297+00:00",
+      "delivered": true
+    },
+    "88269dfa1960e61cf31fc5ef9c8a4df58c88084900af93b662eea2b76dc69d55": {
+      "website_id": "exim-bank",
+      "org_name": "EXIM Bank",
+      "title": "ADDENDUM (3) TO ADVERTISEMENT NO. HRM/MT/M/2026-27/05",
+      "url": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
+      "published_date": null,
+      "fingerprint": "88269dfa1960e61cf31fc5ef9c8a4df58c88084900af93b662eea2b76dc69d55",
+      "first_seen": "2026-12-12T06:51:45.408669+00:00",
       "delivered": true
     }
   },
