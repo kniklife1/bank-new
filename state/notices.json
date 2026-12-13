@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-12T15:57:48.719379+00:00",
+  "last_run_timestamp": "2026-12-13T01:12:37.689747+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4374,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4375,
+    "last_run_new_notices": 1,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43793,6 +43793,17 @@
       "fingerprint": "cff9d47e363ec9e9830d504bff7ab20209a51bc0a33de85ccc050752a4539762",
       "first_seen": "2026-12-12T15:56:33.962167+00:00",
       "delivered": true
+    },
+    "65551ea03ad6ffdcca0baf4e691353547ea1b643bccec22eddcc7a88a7c4dc6d": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
+      "url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+      "published_date": "08 Dec, 2026",
+      "fingerprint": "65551ea03ad6ffdcca0baf4e691353547ea1b643bccec22eddcc7a88a7c4dc6d",
+      "first_seen": "2026-12-13T01:11:14.534883+00:00",
+      "delivered": true,
+      "content": "CRP-SPL-XVI Posted on 08 Dec, 2026 Result Status of Online Main Examination for CRP-SPL-XVI"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
