@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-13T01:12:37.689747+00:00",
+  "last_run_timestamp": "2026-12-14T19:07:09.517731+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4375,
+    "total_recorded_notices": 4376,
     "last_run_new_notices": 1,
-    "last_run_errors": 4,
-    "last_run_extraction_ok": 19,
-    "last_run_fetched_ok": 19
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -43804,6 +43804,16 @@
       "first_seen": "2026-12-13T01:11:14.534883+00:00",
       "delivered": true,
       "content": "CRP-SPL-XVI Posted on 08 Dec, 2026 Result Status of Online Main Examination for CRP-SPL-XVI"
+    },
+    "0e12106f317867e21e2847b00b31e958417f33f4d9ff47f3fa430d8064062b60": {
+      "website_id": "uco-bank",
+      "org_name": "UCO Bank",
+      "title": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
+      "url": "https://www.uco.bank.in/documents/20120/1243995/Advertisement+AI-ML+%26+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923",
+      "published_date": null,
+      "fingerprint": "0e12106f317867e21e2847b00b31e958417f33f4d9ff47f3fa430d8064062b60",
+      "first_seen": "2026-12-14T19:06:22.112666+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
