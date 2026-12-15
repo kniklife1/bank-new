@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-15T04:55:13.772232+00:00",
+  "last_run_timestamp": "2026-12-15T05:37:28.229290+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4377,
+    "total_recorded_notices": 4378,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
@@ -43823,6 +43823,16 @@
       "published_date": "November 30, 2026",
       "fingerprint": "31317129a044766f1c2f5f2cab43cc9f0cafea6b087d02d28c5f0263ed80cefb",
       "first_seen": "2026-12-15T04:53:45.570946+00:00",
+      "delivered": true
+    },
+    "53044efcdc0411a46e43b5e26e22f92452fbce6fe69875421f4f792624420f07": {
+      "website_id": "bank-of-maharashtra",
+      "org_name": "Bank of Maharashtra",
+      "title": "Export Promotion Mission- Niryat Protshan",
+      "url": "https://bankofmaharashtra.bank.in/export-promotion-mission",
+      "published_date": null,
+      "fingerprint": "53044efcdc0411a46e43b5e26e22f92452fbce6fe69875421f4f792624420f07",
+      "first_seen": "2026-12-15T05:36:41.838312+00:00",
       "delivered": true
     }
   },
