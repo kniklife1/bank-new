@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-15T11:54:22.523205+00:00",
+  "last_run_timestamp": "2026-12-15T14:04:59.125879+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4379,
+    "total_recorded_notices": 4380,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43843,6 +43843,16 @@
       "published_date": "Dec 15, 2026",
       "fingerprint": "bc0fa012cf8d55e63cbf2a944af1db58289f9b3db5fa6f45073d4e1f67f5a2ad",
       "first_seen": "2026-12-15T11:52:44.157801+00:00",
+      "delivered": true
+    },
+    "09b1206f7b93689e78ebae9f41abdcfa02b6275e236ae52be2ab09fadc3cdc4b": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+      "published_date": "Dec 15, 2026",
+      "fingerprint": "09b1206f7b93689e78ebae9f41abdcfa02b6275e236ae52be2ab09fadc3cdc4b",
+      "first_seen": "2026-12-15T14:03:16.125273+00:00",
       "delivered": true
     }
   },
