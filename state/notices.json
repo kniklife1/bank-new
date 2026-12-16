@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-16T10:13:12.377223+00:00",
+  "last_run_timestamp": "2026-12-16T10:41:37.396663+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4385,
+    "total_recorded_notices": 4386,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43903,6 +43903,16 @@
       "published_date": null,
       "fingerprint": "b329529ad2327dc9b486d3dc82a81f44864a36ab0d24bd89829012a6c47861bd",
       "first_seen": "2026-12-16T10:11:37.270467+00:00",
+      "delivered": true
+    },
+    "c90b8cb06fbd01d7976fbf649e706f5ec24a14fad8d16e651280bf3ccb00bc9c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13787&Mode=0",
+      "published_date": null,
+      "fingerprint": "c90b8cb06fbd01d7976fbf649e706f5ec24a14fad8d16e651280bf3ccb00bc9c",
+      "first_seen": "2026-12-16T10:40:01.706459+00:00",
       "delivered": true
     }
   },
