@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-15T14:04:59.125879+00:00",
+  "last_run_timestamp": "2026-12-16T04:42:30.294210+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4380,
+    "total_recorded_notices": 4381,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43853,6 +43853,16 @@
       "published_date": "Dec 15, 2026",
       "fingerprint": "09b1206f7b93689e78ebae9f41abdcfa02b6275e236ae52be2ab09fadc3cdc4b",
       "first_seen": "2026-12-15T14:03:16.125273+00:00",
+      "delivered": true
+    },
+    "3adf3f325bd8e1771ecbc625f940e6ab6139f40ba0d7109937ae4bdfcf5be303": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13789&Mode=0",
+      "published_date": null,
+      "fingerprint": "3adf3f325bd8e1771ecbc625f940e6ab6139f40ba0d7109937ae4bdfcf5be303",
+      "first_seen": "2026-12-16T04:41:04.901111+00:00",
       "delivered": true
     }
   },
