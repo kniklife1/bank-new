@@ -3,7 +3,7 @@
   "last_run_timestamp": "2026-12-16T12:08:17.778608+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4388,
+    "total_recorded_notices": 4389,
     "last_run_new_notices": 1,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43933,6 +43933,16 @@
       "published_date": "Dec 16, 2026",
       "fingerprint": "518ed5c7713fecca4aff8648215f3ea0cf456c44c1b75d12c334da469be1957d",
       "first_seen": "2026-12-16T12:06:48.747090+00:00",
+      "delivered": true
+    },
+    "e592b811a092e51e6f90433af9eb81422a3c63da8def4e9860f9253a2fc8999c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Conversion/Switch of Government of India Dated Securities",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+      "published_date": "Dec 16, 2026",
+      "fingerprint": "e592b811a092e51e6f90433af9eb81422a3c63da8def4e9860f9253a2fc8999c",
+      "first_seen": "2026-12-16T12:20:59.701915+00:00",
       "delivered": true
     }
   },
