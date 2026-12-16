@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-16T12:08:17.778608+00:00",
+  "last_run_timestamp": "2026-12-16T13:06:05.213286+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4389,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4390,
+    "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43943,6 +43943,16 @@
       "published_date": "Dec 16, 2026",
       "fingerprint": "e592b811a092e51e6f90433af9eb81422a3c63da8def4e9860f9253a2fc8999c",
       "first_seen": "2026-12-16T12:20:59.701915+00:00",
+      "delivered": true
+    },
+    "13bd5d060d8add6a2db929a589dd3d36cd64fbc0cca97c60910d14f61c4d1557": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "published_date": null,
+      "fingerprint": "13bd5d060d8add6a2db929a589dd3d36cd64fbc0cca97c60910d14f61c4d1557",
+      "first_seen": "2026-12-16T13:03:47.435569+00:00",
       "delivered": true
     }
   },
