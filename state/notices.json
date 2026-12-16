@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-16T11:40:02.087750+00:00",
+  "last_run_timestamp": "2026-12-16T12:08:17.778608+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4387,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4388,
+    "last_run_new_notices": 1,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -43923,6 +43923,16 @@
       "published_date": "Dec 15, 2026",
       "fingerprint": "5cb84494c6cb914c7e44724b2ebb97372b4541b808082676cb675b6a3a9afd73",
       "first_seen": "2026-12-16T11:38:22.164131+00:00",
+      "delivered": true
+    },
+    "518ed5c7713fecca4aff8648215f3ea0cf456c44c1b75d12c334da469be1957d": {
+      "website_id": "rbi-opportunities",
+      "org_name": "RBI Opportunities",
+      "title": "Recruitment for the Post of Office Attendant in Reserve Bank of India – Panel Year 2025 – Display of Roll Numbers of Finally Selected Candidates for Appointment in the Bank’s Patna & Ranchi Office",
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5266",
+      "published_date": "Dec 16, 2026",
+      "fingerprint": "518ed5c7713fecca4aff8648215f3ea0cf456c44c1b75d12c334da469be1957d",
+      "first_seen": "2026-12-16T12:06:48.747090+00:00",
       "delivered": true
     }
   },
