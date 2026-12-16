@@ -3,7 +3,7 @@
   "last_run_timestamp": "2026-12-16T04:42:30.294210+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4381,
+    "total_recorded_notices": 4382,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43863,6 +43863,16 @@
       "published_date": null,
       "fingerprint": "3adf3f325bd8e1771ecbc625f940e6ab6139f40ba0d7109937ae4bdfcf5be303",
       "first_seen": "2026-12-16T04:41:04.901111+00:00",
+      "delivered": true
+    },
+    "9cdcd36ec43b6e1e0cb0e3cac5955f3c8d2a93daa89951ab1d2fb074fe7d2e94": {
+      "website_id": "punjab-and-sind-bank",
+      "org_name": "Punjab & Sind Bank",
+      "title": "LATERAL RECRUITMENT OF SPECIALIST OFFICERS IN MMGS-II, MMGS-III AND SMGS-IV – NOTICE FOR EXTENSION OF LAST DATE FOR SUBMISSION OF ONLINE APPLICATIONS PDF file download",
+      "url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026121610175142730.pdf",
+      "published_date": "2026-12-16",
+      "fingerprint": "9cdcd36ec43b6e1e0cb0e3cac5955f3c8d2a93daa89951ab1d2fb074fe7d2e94",
+      "first_seen": "2026-12-16T04:55:50.639833+00:00",
       "delivered": true
     }
   },
