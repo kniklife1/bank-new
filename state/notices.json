@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-16T04:42:30.294210+00:00",
+  "last_run_timestamp": "2026-12-16T07:48:20.966309+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4382,
+    "total_recorded_notices": 4383,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -43873,6 +43873,16 @@
       "published_date": "2026-12-16",
       "fingerprint": "9cdcd36ec43b6e1e0cb0e3cac5955f3c8d2a93daa89951ab1d2fb074fe7d2e94",
       "first_seen": "2026-12-16T04:55:50.639833+00:00",
+      "delivered": true
+    },
+    "6d516b045002f7bc8e819ce84af8689d33227491719e45796886ebad3cad785c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13791&Mode=0",
+      "published_date": "Dec 15, 2026",
+      "fingerprint": "6d516b045002f7bc8e819ce84af8689d33227491719e45796886ebad3cad785c",
+      "first_seen": "2026-12-16T07:46:49.459294+00:00",
       "delivered": true
     }
   },
