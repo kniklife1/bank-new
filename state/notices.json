@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-17T13:15:01.990545+00:00",
+  "last_run_timestamp": "2026-12-17T13:33:13.199933+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4402,
-    "last_run_new_notices": 3,
+    "total_recorded_notices": 4403,
+    "last_run_new_notices": 0,
     "last_run_errors": 2,
     "last_run_extraction_ok": 21,
     "last_run_fetched_ok": 21
@@ -44077,6 +44077,16 @@
       "published_date": "13-Nov-2026",
       "fingerprint": "092e376d7fcab31dc59726e535b5c2c61268c24a492b41e950160690aecf3e92",
       "first_seen": "2026-12-17T13:13:17.753029+00:00",
+      "delivered": true
+    },
+    "383fdc204c57243bd94b85688d7b00e92f15629c66a5ac0619f026947c0299e9": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Governor’s Interaction with MSMEs and Banks",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+      "published_date": "Dec 17, 2026",
+      "fingerprint": "383fdc204c57243bd94b85688d7b00e92f15629c66a5ac0619f026947c0299e9",
+      "first_seen": "2026-12-17T13:31:32.124324+00:00",
       "delivered": true
     }
   },
