@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-16T13:06:05.213286+00:00",
+  "last_run_timestamp": "2026-12-17T07:26:02.831050+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4390,
-    "last_run_new_notices": 0,
-    "last_run_errors": 4,
-    "last_run_extraction_ok": 19,
-    "last_run_fetched_ok": 19
+    "total_recorded_notices": 4394,
+    "last_run_new_notices": 3,
+    "last_run_errors": 3,
+    "last_run_extraction_ok": 20,
+    "last_run_fetched_ok": 20
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -43954,6 +43954,49 @@
       "fingerprint": "13bd5d060d8add6a2db929a589dd3d36cd64fbc0cca97c60910d14f61c4d1557",
       "first_seen": "2026-12-16T13:03:47.435569+00:00",
       "delivered": true
+    },
+    "e8161c102a3e584b416dce021bd5844fbb55e8cdcac42c677ccca4c60ac31287": {
+      "website_id": "idbi-bank",
+      "org_name": "IDBI Bank",
+      "title": "Notice for Brokers’ Empanelment (FY 2027-28)",
+      "url": "https://www.idbi.bank.in/notices-adv/pdf/Broker-Empanelment-Notice-Annex-A-Annex-B-Treasury-Dec-2026.pdf",
+      "published_date": null,
+      "fingerprint": "e8161c102a3e584b416dce021bd5844fbb55e8cdcac42c677ccca4c60ac31287",
+      "first_seen": "2026-12-17T07:25:22.672646+00:00",
+      "delivered": true
+    },
+    "516b3b16038828a0287b868ab840d68cd64fbc2e98e6b8619a681eb04e7aa0c8": {
+      "website_id": "nhb",
+      "org_name": "National Housing Bank (NHB)",
+      "title": "Pre-Bid Meeting - Request for Proposal (RFP) For Engagement of Agency for Providing Taxi Services at Jaipur Regional Office of the National Housing Bank (GEM/2026/B/8366193)",
+      "url": "https://www.nhb.org.in/wp-content/uploads/2026/12/Pre-Bid-Meeting-Notice.pdf",
+      "published_date": null,
+      "fingerprint": "516b3b16038828a0287b868ab840d68cd64fbc2e98e6b8619a681eb04e7aa0c8",
+      "first_seen": "2026-12-17T07:24:36.691084+00:00",
+      "delivered": true,
+      "content": "15/12/2026new Pre-Bid Meeting - Request for Proposal (RFP) For Engagement of Agency for Providing Taxi Services at Jaipur Regional Office of the National Housing Bank (GEM/2026/B/8366193) Size:- 70.44 KBFile Name:- Pre-Bid-Meeting-Notice.pdf English File Download"
+    },
+    "44b66bfed4c715301e008ff67aa15eae53dae4c09aada43dc99fde311936ed95": {
+      "website_id": "nhb",
+      "org_name": "National Housing Bank (NHB)",
+      "title": "Request for Proposal (RFP) For Engagement of Agency for Providing Taxi Services at Jaipur Regional Office of the National Housing Bank (GEM/2026/B/8366193)",
+      "url": "https://www.nhb.org.in/wp-content/uploads/2026/12/GeM-Bidding-10272595-1.pdf",
+      "published_date": null,
+      "fingerprint": "44b66bfed4c715301e008ff67aa15eae53dae4c09aada43dc99fde311936ed95",
+      "first_seen": "2026-12-17T07:24:36.691462+00:00",
+      "delivered": true,
+      "content": "10/12/2026new Request for Proposal (RFP) For Engagement of Agency for Providing Taxi Services at Jaipur Regional Office of the National Housing Bank (GEM/2026/B/8366193) Size:- 115.51 KBFile Name:- GeM-Bidding-10272595-1.pdf English File Download"
+    },
+    "1bb0f4d4dd1cbc11b19d9a13a57f89081493d2b1588fff4bdca8e89e4393ea0a": {
+      "website_id": "nhb",
+      "org_name": "National Housing Bank (NHB)",
+      "title": "Revised Expression of Interest (EOI) for the Empanelment of Broker(s) for NHB Term Deposit Scheme",
+      "url": "https://www.nhb.org.in/wp-content/uploads/2026/12/NHB-_EoI-RFP_-TD-Broker-EOI-00069.pdf",
+      "published_date": null,
+      "fingerprint": "1bb0f4d4dd1cbc11b19d9a13a57f89081493d2b1588fff4bdca8e89e4393ea0a",
+      "first_seen": "2026-12-17T07:24:36.692416+00:00",
+      "delivered": true,
+      "content": "08/12/2026new Revised Expression of Interest (EOI) for the Empanelment of Broker(s) for NHB Term Deposit Scheme Size:- 1.00 MBFile Name:- NHB-_EoI-RFP_-TD-Broker-EOI-00069.pdf English File Download"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
