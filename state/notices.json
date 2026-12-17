@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-17T12:18:27.559567+00:00",
+  "last_run_timestamp": "2026-12-17T13:15:01.990545+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4398,
-    "last_run_new_notices": 0,
-    "last_run_errors": 3,
-    "last_run_extraction_ok": 20,
-    "last_run_fetched_ok": 20
+    "total_recorded_notices": 4402,
+    "last_run_new_notices": 3,
+    "last_run_errors": 2,
+    "last_run_extraction_ok": 21,
+    "last_run_fetched_ok": 21
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44036,6 +44036,47 @@
       "published_date": "Dec 17, 2026",
       "fingerprint": "b364f9cf8f91752311f7472ed4e4f5384a54bd2fa903f36a875225a06da0cf99",
       "first_seen": "2026-12-17T12:16:32.686628+00:00",
+      "delivered": true
+    },
+    "92f482428542001bd32967a38cd6271777be0b369c3f233551a94084e360e799": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "CRP-CSA-XV",
+      "url": "https://www.ibps.in/index.php/clerical-cadre-xv/",
+      "published_date": "15 Dec, 2026",
+      "fingerprint": "92f482428542001bd32967a38cd6271777be0b369c3f233551a94084e360e799",
+      "first_seen": "2026-12-17T13:13:17.751576+00:00",
+      "delivered": true,
+      "content": "CRP-CSA-XV Posted on 15 Dec, 2026"
+    },
+    "d64f51a0f2a563ebf28fb116ec87e69511bc7aeb36a416ad3be84decb5c81057": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+      "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+      "published_date": "12-Dec-2026",
+      "fingerprint": "d64f51a0f2a563ebf28fb116ec87e69511bc7aeb36a416ad3be84decb5c81057",
+      "first_seen": "2026-12-17T13:13:17.752006+00:00",
+      "delivered": true
+    },
+    "cec5df15253fabac91d074d46de2559e411e0d6963babab89955a9921c736dba": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "url": "https://ibpsreg.ibps.in/nseclnove26/",
+      "published_date": "09-Dec-2026",
+      "fingerprint": "cec5df15253fabac91d074d46de2559e411e0d6963babab89955a9921c736dba",
+      "first_seen": "2026-12-17T13:13:17.752125+00:00",
+      "delivered": true
+    },
+    "092e376d7fcab31dc59726e535b5c2c61268c24a492b41e950160690aecf3e92": {
+      "website_id": "ibps",
+      "org_name": "IBPS",
+      "title": "MANIT Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions Registration From 13-Nov-2026",
+      "url": "https://ibpsreg.ibps.in/manitboct26/",
+      "published_date": "13-Nov-2026",
+      "fingerprint": "092e376d7fcab31dc59726e535b5c2c61268c24a492b41e950160690aecf3e92",
+      "first_seen": "2026-12-17T13:13:17.753029+00:00",
       "delivered": true
     }
   },
