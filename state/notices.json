@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-18T07:13:01.796021+00:00",
+  "last_run_timestamp": "2026-12-18T08:23:04.306947+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4404,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4406,
+    "last_run_new_notices": 2,
     "last_run_errors": 2,
     "last_run_extraction_ok": 21,
     "last_run_fetched_ok": 21
@@ -44097,6 +44097,26 @@
       "published_date": "Dec 18, 2026",
       "fingerprint": "d37a14b439a895def492d8cc082124fcb2ce56762dbe933c77ce1940e3a35610",
       "first_seen": "2026-12-18T07:11:10.618711+00:00",
+      "delivered": true
+    },
+    "bb53109fc74005484c6da10bdc8d320c865c17de1418539547bdd8cec9915b18": {
+      "website_id": "exim-bank",
+      "org_name": "EXIM Bank",
+      "title": "LIST OF CANDIDATES SELECTED AS DEPUTY MANAGERS – INFORMATION SECURITY (AD. NO: HRM/ DM/ 2026-27/ 03)",
+      "url": "https://www.eximbankindia.in/sites/default/files/2026-12/Final%20Result%20-%20DM%20-%20ISU.pdf",
+      "published_date": null,
+      "fingerprint": "bb53109fc74005484c6da10bdc8d320c865c17de1418539547bdd8cec9915b18",
+      "first_seen": "2026-12-18T08:22:01.794271+00:00",
+      "delivered": true
+    },
+    "ab00984e6e5bd41e9a1087857474cf0ad4d0afb6d31abfcdccf4a04d77391766": {
+      "website_id": "exim-bank",
+      "org_name": "EXIM Bank",
+      "title": "LIST OF CANDIDATES SELECTED AS MANAGEMENT TRAINEES – HUMAN RESOURCE MANAGEMENT and ADMINISTRATION (AD. NO: HRM/ MT/ 2026-27/ 01)",
+      "url": "https://www.eximbankindia.in/sites/default/files/2026-12/Final%20Result%20-%20MT%20%28HR%20and%20ADMIN%29%202026.pdf",
+      "published_date": null,
+      "fingerprint": "ab00984e6e5bd41e9a1087857474cf0ad4d0afb6d31abfcdccf4a04d77391766",
+      "first_seen": "2026-12-18T08:22:01.794402+00:00",
       "delivered": true
     }
   },
