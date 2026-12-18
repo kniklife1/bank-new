@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-17T13:33:13.199933+00:00",
+  "last_run_timestamp": "2026-12-18T07:13:01.796021+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4403,
+    "total_recorded_notices": 4404,
     "last_run_new_notices": 0,
     "last_run_errors": 2,
     "last_run_extraction_ok": 21,
@@ -44087,6 +44087,16 @@
       "published_date": "Dec 17, 2026",
       "fingerprint": "383fdc204c57243bd94b85688d7b00e92f15629c66a5ac0619f026947c0299e9",
       "first_seen": "2026-12-17T13:31:32.124324+00:00",
+      "delivered": true
+    },
+    "d37a14b439a895def492d8cc082124fcb2ce56762dbe933c77ce1940e3a35610": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "626th Meeting of Central Board of the Reserve Bank of India",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+      "published_date": "Dec 18, 2026",
+      "fingerprint": "d37a14b439a895def492d8cc082124fcb2ce56762dbe933c77ce1940e3a35610",
+      "first_seen": "2026-12-18T07:11:10.618711+00:00",
       "delivered": true
     }
   },
