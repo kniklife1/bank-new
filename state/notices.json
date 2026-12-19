@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-19T12:12:36.940386+00:00",
+  "last_run_timestamp": "2026-12-19T13:22:34.810480+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4409,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4411,
+    "last_run_new_notices": 2,
     "last_run_errors": 2,
     "last_run_extraction_ok": 21,
     "last_run_fetched_ok": 21
@@ -44149,6 +44149,28 @@
       "fingerprint": "a175ab0db8d33961bb7b3a7debc4c697c33761fb3e4e4326690e00c043c022dc",
       "first_seen": "2026-12-19T12:11:05.945588+00:00",
       "delivered": true
+    },
+    "1885ed40fa7743f3b6567fd350bdce2f7f4a6fc221f40892fd22703073ada0a2": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "CHIEF MANAGER (PRODUCT & RESEARCH - FOREX & RUPEE DERIVATIVES) - LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/SCO_26_CMSelectlist.pdf/a344a66c-4b82-d5c7-ecb8-0eb02896fede?t=1797684766509",
+      "published_date": null,
+      "fingerprint": "1885ed40fa7743f3b6567fd350bdce2f7f4a6fc221f40892fd22703073ada0a2",
+      "first_seen": "2026-12-19T13:21:06.048882+00:00",
+      "delivered": true,
+      "content": "CHIEF MANAGER (PRODUCT & RESEARCH - FOREX & RUPEE DERIVATIVES) - LIST OF CANDIDATES PROVISIONALLY SELECTED (NEW)"
+    },
+    "958c57413747c83063defa6576619c5dd2b85c4264d612224e7ecb9f11da972c": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "MANAGER (PRODUCT & RESEARCH ANALYST) - LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/sco_26_SELECT+list_MGR+.pdf/b3664467-873a-452e-8ef8-d5aff236f134?t=1797684672666",
+      "published_date": null,
+      "fingerprint": "958c57413747c83063defa6576619c5dd2b85c4264d612224e7ecb9f11da972c",
+      "first_seen": "2026-12-19T13:21:06.049054+00:00",
+      "delivered": true,
+      "content": "MANAGER (PRODUCT & RESEARCH ANALYST) - LIST OF CANDIDATES PROVISIONALLY SELECTED(NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
