@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-18T12:24:14.944860+00:00",
+  "last_run_timestamp": "2026-12-19T04:53:06.965791+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4407,
+    "total_recorded_notices": 4408,
     "last_run_new_notices": 1,
-    "last_run_errors": 3,
-    "last_run_extraction_ok": 20,
-    "last_run_fetched_ok": 20
+    "last_run_errors": 2,
+    "last_run_extraction_ok": 21,
+    "last_run_fetched_ok": 21
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44129,6 +44129,16 @@
       "first_seen": "2026-12-18T12:21:14.207938+00:00",
       "delivered": true,
       "content": "18/12/2026new Recruitment of General Manager-IT and Assistant General Manager-HR in National Housing Bank on Deputation Basis"
+    },
+    "5f2d8a265262a81354cf58eb6ea9b261886c5ab0bb21c42ba177e93f96c8d08f": {
+      "website_id": "gic-re",
+      "org_name": "General Insurance Corporation (GIC Re)",
+      "title": "APPOINTMENT OF A FIRM FOR COMPREHENSIVE REVIEW OF LONDON BRANCH (FY 2024-25 & FY 2025-26)",
+      "url": "https://www.gicre.in/en/images/2026/RFP_Comprehensive_Review_London_Branch.pdf",
+      "published_date": null,
+      "fingerprint": "5f2d8a265262a81354cf58eb6ea9b261886c5ab0bb21c42ba177e93f96c8d08f",
+      "first_seen": "2026-12-19T04:52:57.852620+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
