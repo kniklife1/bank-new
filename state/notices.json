@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-21T18:33:02.086704+00:00",
+  "last_run_timestamp": "2026-12-22T06:24:03.855619+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4413,
+    "total_recorded_notices": 4414,
     "last_run_new_notices": 0,
     "last_run_errors": 2,
     "last_run_extraction_ok": 21,
@@ -44190,6 +44190,16 @@
       "published_date": null,
       "fingerprint": "4117a53f7c674666182739d3b997a2a10876aab246e8eddf507a4345f10dda47",
       "first_seen": "2026-12-21T18:32:28.096820+00:00",
+      "delivered": true
+    },
+    "167dfcba0625da884495b90e9db3315aa69997e578c80bfac64520edae9b4185": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "NeSL Fee Structure for Retail Loans",
+      "url": "https://www.canarabank.bank.in/documents/d/guest/nesl-fee-structure-for-retail-loans",
+      "published_date": null,
+      "fingerprint": "167dfcba0625da884495b90e9db3315aa69997e578c80bfac64520edae9b4185",
+      "first_seen": "2026-12-22T06:21:18.633905+00:00",
       "delivered": true
     }
   },
