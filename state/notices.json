@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-22T06:24:03.855619+00:00",
+  "last_run_timestamp": "2026-12-22T10:13:50.808640+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4414,
+    "total_recorded_notices": 4426,
     "last_run_new_notices": 0,
     "last_run_errors": 2,
     "last_run_extraction_ok": 21,
@@ -44200,6 +44200,126 @@
       "published_date": null,
       "fingerprint": "167dfcba0625da884495b90e9db3315aa69997e578c80bfac64520edae9b4185",
       "first_seen": "2026-12-22T06:21:18.633905+00:00",
+      "delivered": true
+    },
+    "345548bdea0a975350289589ae42543cbb46353bf6c151281c9ff075f9b7e708": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+      "published_date": "Dec 22, 2026",
+      "fingerprint": "345548bdea0a975350289589ae42543cbb46353bf6c151281c9ff075f9b7e708",
+      "first_seen": "2026-12-22T10:11:09.524840+00:00",
+      "delivered": true
+    },
+    "952c00bbaa58b1076714561a0138ba00c4626f099d4b226b7908ac091a355d6c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "published_date": "Dec 22, 2026",
+      "fingerprint": "952c00bbaa58b1076714561a0138ba00c4626f099d4b226b7908ac091a355d6c",
+      "first_seen": "2026-12-22T10:11:13.254727+00:00",
+      "delivered": true
+    },
+    "7d96016f8da71e636d3005a3d71543384397caf52472e0fc04b7619cc5e0d61e": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13804&Mode=0",
+      "published_date": "Dec 22, 2026",
+      "fingerprint": "7d96016f8da71e636d3005a3d71543384397caf52472e0fc04b7619cc5e0d61e",
+      "first_seen": "2026-12-22T10:11:13.254986+00:00",
+      "delivered": true
+    },
+    "730a0a709fd840e71d1d07d149bd31c95d2e838187d4a6b0b3ccc7d54337f4c3": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13803&Mode=0",
+      "published_date": "Dec 22, 2026",
+      "fingerprint": "730a0a709fd840e71d1d07d149bd31c95d2e838187d4a6b0b3ccc7d54337f4c3",
+      "first_seen": "2026-12-22T10:11:13.255282+00:00",
+      "delivered": true
+    },
+    "b1ae698f5b16f89ca5091245a06f16e26186ab8575a2fe197a6f2a986ee42892": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "published_date": null,
+      "fingerprint": "b1ae698f5b16f89ca5091245a06f16e26186ab8575a2fe197a6f2a986ee42892",
+      "first_seen": "2026-12-22T10:11:13.255554+00:00",
+      "delivered": true
+    },
+    "acaee0410c01bba4544066b214430ae070e4e4354e6a4fa3fec50aee5c9dbb23": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "published_date": null,
+      "fingerprint": "acaee0410c01bba4544066b214430ae070e4e4354e6a4fa3fec50aee5c9dbb23",
+      "first_seen": "2026-12-22T10:11:13.255836+00:00",
+      "delivered": true
+    },
+    "3cffa2e033aee9b3d77f3701b4f7756e08f8fb02a3f7f69f0374a2444bd478a3": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "published_date": null,
+      "fingerprint": "3cffa2e033aee9b3d77f3701b4f7756e08f8fb02a3f7f69f0374a2444bd478a3",
+      "first_seen": "2026-12-22T10:11:13.256109+00:00",
+      "delivered": true
+    },
+    "472933299da47706c82b3b70b210b1fc505fa36dd2e0f8600ec6f75e747e8707": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13799&Mode=0",
+      "published_date": null,
+      "fingerprint": "472933299da47706c82b3b70b210b1fc505fa36dd2e0f8600ec6f75e747e8707",
+      "first_seen": "2026-12-22T10:11:13.256391+00:00",
+      "delivered": true
+    },
+    "08636943c60c62e2a913504c4ff845cd62cecdc8507e89ba0e355d61a169b945": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13798&Mode=0",
+      "published_date": null,
+      "fingerprint": "08636943c60c62e2a913504c4ff845cd62cecdc8507e89ba0e355d61a169b945",
+      "first_seen": "2026-12-22T10:11:13.256649+00:00",
+      "delivered": true
+    },
+    "409257a91cc721435e93f4a0efc62d2e2a5aabfa7ed9aba838f9f838c224f6b1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13797&Mode=0",
+      "published_date": null,
+      "fingerprint": "409257a91cc721435e93f4a0efc62d2e2a5aabfa7ed9aba838f9f838c224f6b1",
+      "first_seen": "2026-12-22T10:11:13.256898+00:00",
+      "delivered": true
+    },
+    "8d533cecbcdb57bb4f64729b6152e64fac6026fb745d02d97b73816514a6862c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13796&Mode=0",
+      "published_date": null,
+      "fingerprint": "8d533cecbcdb57bb4f64729b6152e64fac6026fb745d02d97b73816514a6862c",
+      "first_seen": "2026-12-22T10:11:13.257155+00:00",
+      "delivered": true
+    },
+    "bdbe15175deeace0fc2113c8571534fbdc0d80467544f9016e92a7f0109b508b": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13795&Mode=0",
+      "published_date": null,
+      "fingerprint": "bdbe15175deeace0fc2113c8571534fbdc0d80467544f9016e92a7f0109b508b",
+      "first_seen": "2026-12-22T10:11:13.257425+00:00",
       "delivered": true
     }
   },
