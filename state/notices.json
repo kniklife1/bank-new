@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-22T10:13:50.808640+00:00",
+  "last_run_timestamp": "2026-12-22T12:04:05.349592+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4426,
-    "last_run_new_notices": 0,
-    "last_run_errors": 2,
-    "last_run_extraction_ok": 21,
-    "last_run_fetched_ok": 21
+    "total_recorded_notices": 4427,
+    "last_run_new_notices": 1,
+    "last_run_errors": 3,
+    "last_run_extraction_ok": 20,
+    "last_run_fetched_ok": 20
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44321,6 +44321,17 @@
       "fingerprint": "bdbe15175deeace0fc2113c8571534fbdc0d80467544f9016e92a7f0109b508b",
       "first_seen": "2026-12-22T10:11:13.257425+00:00",
       "delivered": true
+    },
+    "fad1d8d7abfd52082af0669fd17bfeada5d6be2d75c87a18fa93b5794b8f8912": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "APPLY ONLINE (22.12.2026 TO 11.01.2027)",
+      "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
+      "published_date": "22.12.2026",
+      "fingerprint": "fad1d8d7abfd52082af0669fd17bfeada5d6be2d75c87a18fa93b5794b8f8912",
+      "first_seen": "2026-12-22T12:01:38.321587+00:00",
+      "delivered": true,
+      "content": "APPLY ONLINE (22.12.2026 TO 11.01.2027) (NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
