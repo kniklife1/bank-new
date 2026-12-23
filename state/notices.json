@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-22T12:04:05.349592+00:00",
+  "last_run_timestamp": "2026-12-23T06:55:16.940898+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4427,
+    "total_recorded_notices": 4428,
     "last_run_new_notices": 1,
     "last_run_errors": 3,
     "last_run_extraction_ok": 20,
@@ -44332,6 +44332,16 @@
       "first_seen": "2026-12-22T12:01:38.321587+00:00",
       "delivered": true,
       "content": "APPLY ONLINE (22.12.2026 TO 11.01.2027) (NEW)"
+    },
+    "fb768680825a05602ed7fdc9590581ae0828bb7ccf7c637821e8ceeccf61da94": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "ENGAGEMENT TO THE POSTS OF INTERNAL OMBUDSMAN AND CHIEF DIGITAL OFFICER ON CONTRACT BASIS[NEW]",
+      "url": "https://canarabank.com/engagement-to-the-posts-of-internal-ombudsman-and-chief-digital-officer-on-contract-basis",
+      "published_date": null,
+      "fingerprint": "fb768680825a05602ed7fdc9590581ae0828bb7ccf7c637821e8ceeccf61da94",
+      "first_seen": "2026-12-23T06:52:20.076796+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
