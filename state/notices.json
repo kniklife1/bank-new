@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-23T07:52:33.458736+00:00",
+  "last_run_timestamp": "2026-12-23T08:16:32.934503+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4433,
+    "total_recorded_notices": 4435,
     "last_run_new_notices": 0,
-    "last_run_errors": 2,
-    "last_run_extraction_ok": 21,
-    "last_run_fetched_ok": 21
+    "last_run_errors": 3,
+    "last_run_extraction_ok": 20,
+    "last_run_fetched_ok": 20
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44391,6 +44391,26 @@
       "published_date": null,
       "fingerprint": "9b90d2fe44b9856f9b4c2dbebde2e3c7ce4f4cd95ef9abe97014afd74a6614aa",
       "first_seen": "2026-12-23T07:51:23.433066+00:00",
+      "delivered": true
+    },
+    "ac427c2167cb3f260c21b9f89e1b83b40f81ca48b7a92db338ec577e079b80fb": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "Corporate Builders",
+      "url": "https://www.canarabank.bank.in/documents/d/guest/housing-loan-corporate-builders-and-their-representatives",
+      "published_date": null,
+      "fingerprint": "ac427c2167cb3f260c21b9f89e1b83b40f81ca48b7a92db338ec577e079b80fb",
+      "first_seen": "2026-12-23T08:11:21.208244+00:00",
+      "delivered": true
+    },
+    "1fab38a345940528f3dda7337b95e56733c762c59581b3e5991b9923cf0d8f32": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "Digital Property Due Diligence Agency",
+      "url": "https://www.canarabank.bank.in/documents/d/guest/digital-property-due-diligence-agency",
+      "published_date": null,
+      "fingerprint": "1fab38a345940528f3dda7337b95e56733c762c59581b3e5991b9923cf0d8f32",
+      "first_seen": "2026-12-23T08:11:21.208361+00:00",
       "delivered": true
     }
   },
