@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-23T07:05:03.961147+00:00",
+  "last_run_timestamp": "2026-12-23T07:52:33.458736+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4429,
+    "total_recorded_notices": 4433,
     "last_run_new_notices": 0,
     "last_run_errors": 2,
     "last_run_extraction_ok": 21,
@@ -44351,6 +44351,46 @@
       "published_date": null,
       "fingerprint": "7027a653157d8f23aaf0819f7073d640935f197432096d299c3462b72d482a7d",
       "first_seen": "2026-12-23T07:03:06.925787+00:00",
+      "delivered": true
+    },
+    "20cc6a389ed5f7b8521c36275592b1a702b1f0298de1633c9f15c4879ea79d13": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "Corporate Direct Selling Agents (C-DSAs)",
+      "url": "https://www.canarabank.bank.in/documents/d/guest/housing-loan-corporate-direct-selling-agents",
+      "published_date": null,
+      "fingerprint": "20cc6a389ed5f7b8521c36275592b1a702b1f0298de1633c9f15c4879ea79d13",
+      "first_seen": "2026-12-23T07:51:23.430106+00:00",
+      "delivered": true
+    },
+    "e516ca516d5d8e4dac2b12353114bac908e5ef37ebae09635d0f573c63be919b": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "Vehicle Dealers",
+      "url": "https://www.canarabank.bank.in/documents/d/guest/vehicle-loan-vehicle-dealers",
+      "published_date": null,
+      "fingerprint": "e516ca516d5d8e4dac2b12353114bac908e5ef37ebae09635d0f573c63be919b",
+      "first_seen": "2026-12-23T07:51:23.431641+00:00",
+      "delivered": true
+    },
+    "21338e4a1f79022b9a69bad2dc36293ac5cb2f89b23e4f1bdc234bc3f622ae72": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "Corporate Vehicle-Direct Selling Agents (CV-DSAs)",
+      "url": "https://www.canarabank.bank.in/documents/d/guest/vehicle-loan-corporate-vehicle-direct-selling-agent",
+      "published_date": null,
+      "fingerprint": "21338e4a1f79022b9a69bad2dc36293ac5cb2f89b23e4f1bdc234bc3f622ae72",
+      "first_seen": "2026-12-23T07:51:23.431739+00:00",
+      "delivered": true
+    },
+    "9b90d2fe44b9856f9b4c2dbebde2e3c7ce4f4cd95ef9abe97014afd74a6614aa": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "Education Loan-Corporate Direct Selling Agents (EL-CDSAs)",
+      "url": "https://www.canarabank.bank.in/documents/d/guest/education-loan-corporate-direct-selling-agents",
+      "published_date": null,
+      "fingerprint": "9b90d2fe44b9856f9b4c2dbebde2e3c7ce4f4cd95ef9abe97014afd74a6614aa",
+      "first_seen": "2026-12-23T07:51:23.433066+00:00",
       "delivered": true
     }
   },
