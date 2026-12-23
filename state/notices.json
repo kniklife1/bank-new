@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-23T06:55:16.940898+00:00",
+  "last_run_timestamp": "2026-12-23T07:05:03.961147+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4428,
-    "last_run_new_notices": 1,
-    "last_run_errors": 3,
-    "last_run_extraction_ok": 20,
-    "last_run_fetched_ok": 20
+    "total_recorded_notices": 4429,
+    "last_run_new_notices": 0,
+    "last_run_errors": 2,
+    "last_run_extraction_ok": 21,
+    "last_run_fetched_ok": 21
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44341,6 +44341,16 @@
       "published_date": null,
       "fingerprint": "fb768680825a05602ed7fdc9590581ae0828bb7ccf7c637821e8ceeccf61da94",
       "first_seen": "2026-12-23T06:52:20.076796+00:00",
+      "delivered": true
+    },
+    "7027a653157d8f23aaf0819f7073d640935f197432096d299c3462b72d482a7d": {
+      "website_id": "canara-bank",
+      "org_name": "Canara Bank",
+      "title": "Direct Selling Agents (DSAs)",
+      "url": "https://www.canarabank.bank.in/${url}",
+      "published_date": null,
+      "fingerprint": "7027a653157d8f23aaf0819f7073d640935f197432096d299c3462b72d482a7d",
+      "first_seen": "2026-12-23T07:03:06.925787+00:00",
       "delivered": true
     }
   },
