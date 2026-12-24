@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-24T11:44:10.118126+00:00",
+  "last_run_timestamp": "2026-12-24T12:13:52.692764+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4438,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4441,
+    "last_run_new_notices": 3,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -44442,6 +44442,39 @@
       "fingerprint": "a719c58d31f4889d9cb5d1c2a8b992b5c546de86d1f63be542a8c72399cf0ca4",
       "first_seen": "2026-12-24T11:41:19.223111+00:00",
       "delivered": true
+    },
+    "efc7e2d63b93dc870f3f4f0b346ed8a8bd203456f473566e881ec27eebe8d0df": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "DEPUTY MANAGER - AI SPECIALISTS : LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+AI.pdf/13f2f288-13bb-c087-2974-1e85117b04d6?t=1798112813387",
+      "published_date": "24-12-2026",
+      "fingerprint": "efc7e2d63b93dc870f3f4f0b346ed8a8bd203456f473566e881ec27eebe8d0df",
+      "first_seen": "2026-12-24T12:11:03.100034+00:00",
+      "delivered": true,
+      "content": "DEPUTY MANAGER - AI SPECIALISTS : LIST OF CANDIDATES PROVISIONALLY SELECTED(NEW)"
+    },
+    "87ff083e2823409cf12f59e77f9b76d816d7bb629637f853256a58257db5e683": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "DEPUTY MANAGER - IT SECURITY EXPERT : LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_DM+-+IT+Security+Expert.pdf/2de805bb-fa25-3f50-1427-565a94e583f6?t=1798112863907",
+      "published_date": "24-12-2026",
+      "fingerprint": "87ff083e2823409cf12f59e77f9b76d816d7bb629637f853256a58257db5e683",
+      "first_seen": "2026-12-24T12:11:03.100190+00:00",
+      "delivered": true,
+      "content": "DEPUTY MANAGER - IT SECURITY EXPERT : LIST OF CANDIDATES PROVISIONALLY SELECTED(NEW)"
+    },
+    "34123631716e0c662aa6122960fa682de201e7f300afaaa99b30c30f76a79177": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "DEPUTY MANAGER - CYBER SECURITY ANALYST : LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/24122026_SCO_11_Select+List_Cyber+Security+Analyst.pdf/ab106c23-1a8d-77cd-89dd-bb29ac37e0f9?t=1798112895366",
+      "published_date": "24-12-2026",
+      "fingerprint": "34123631716e0c662aa6122960fa682de201e7f300afaaa99b30c30f76a79177",
+      "first_seen": "2026-12-24T12:11:03.100354+00:00",
+      "delivered": true,
+      "content": "DEPUTY MANAGER - CYBER SECURITY ANALYST : LIST OF CANDIDATES PROVISIONALLY SELECTED(NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
