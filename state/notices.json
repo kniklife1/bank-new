@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-24T11:13:48.503547+00:00",
+  "last_run_timestamp": "2026-12-24T11:44:10.118126+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4437,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4438,
+    "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
     "last_run_fetched_ok": 19
@@ -44431,6 +44431,16 @@
       "published_date": "Dec 24, 2026",
       "fingerprint": "ce4ea8479e79a9532d7d71f609b88d3bee39e8fd56542aba29ca924ea64126d8",
       "first_seen": "2026-12-24T11:11:10.513274+00:00",
+      "delivered": true
+    },
+    "a719c58d31f4889d9cb5d1c2a8b992b5c546de86d1f63be542a8c72399cf0ca4": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+      "published_date": "December 15, 2026",
+      "fingerprint": "a719c58d31f4889d9cb5d1c2a8b992b5c546de86d1f63be542a8c72399cf0ca4",
+      "first_seen": "2026-12-24T11:41:19.223111+00:00",
       "delivered": true
     }
   },
