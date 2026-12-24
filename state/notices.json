@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-24T12:53:34.703513+00:00",
+  "last_run_timestamp": "2026-12-24T14:55:07.582406+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4443,
+    "total_recorded_notices": 4444,
     "last_run_new_notices": 0,
     "last_run_errors": 4,
     "last_run_extraction_ok": 19,
@@ -44494,6 +44494,16 @@
       "published_date": "Dec 24, 2026",
       "fingerprint": "1e547ddfc3f429007a2bfffd11cb59755cb4fe2a038a80df1c23f72651d9b044",
       "first_seen": "2026-12-24T12:51:06.163853+00:00",
+      "delivered": true
+    },
+    "7d352e54eae6cfc4e09fce88edd2b6ae5cf77b324ad1de172acd605175a4ea9d": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0",
+      "published_date": "Dec 24, 2026",
+      "fingerprint": "7d352e54eae6cfc4e09fce88edd2b6ae5cf77b324ad1de172acd605175a4ea9d",
+      "first_seen": "2026-12-24T14:51:20.408010+00:00",
       "delivered": true
     }
   },
