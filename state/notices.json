@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-25T06:34:17.148318+00:00",
+  "last_run_timestamp": "2026-12-26T07:36:34.500388+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4445,
+    "total_recorded_notices": 4446,
     "last_run_new_notices": 0,
-    "last_run_errors": 4,
-    "last_run_extraction_ok": 19,
-    "last_run_fetched_ok": 19
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44514,6 +44514,16 @@
       "published_date": null,
       "fingerprint": "e19e388a5c6487b4c8b2c0cc1f574a3efbafb274add56a16b14c7f546ceada9c",
       "first_seen": "2026-12-25T06:34:11.979510+00:00",
+      "delivered": true
+    },
+    "3c0864082c023daf8c86814505bba34c8973de8e48d72218c805927da126ed93": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "published_date": "Dec 24, 2026",
+      "fingerprint": "3c0864082c023daf8c86814505bba34c8973de8e48d72218c805927da126ed93",
+      "first_seen": "2026-12-26T07:31:27.534161+00:00",
       "delivered": true
     }
   },
