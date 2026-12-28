@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-28T05:54:07.013359+00:00",
+  "last_run_timestamp": "2026-12-28T07:24:59.207637+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4448,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4449,
+    "last_run_new_notices": 1,
     "last_run_errors": 5,
     "last_run_extraction_ok": 17,
     "last_run_fetched_ok": 18
@@ -44545,6 +44545,17 @@
       "fingerprint": "350aeb621581e8c6ade77101f0db8b4f6669d348cd01331c62473b2a823289f9",
       "first_seen": "2026-12-28T05:51:10.147012+00:00",
       "delivered": true
+    },
+    "bc5e9072fcdf3fd5ee9bd8620bf0e3128e07301f51f4a409dcaf612ca7550781": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "FACULTY & MARKETING EXECUTIVE - LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/28122026_SCO_20_Select+list_Marketing+Executive_Faculty.pdf/45b96d2e-b2da-e2dc-4b51-c80e591c8ff1?t=1798441693499",
+      "published_date": "28-12-2026",
+      "fingerprint": "bc5e9072fcdf3fd5ee9bd8620bf0e3128e07301f51f4a409dcaf612ca7550781",
+      "first_seen": "2026-12-28T07:21:01.295320+00:00",
+      "delivered": true,
+      "content": "FACULTY & MARKETING EXECUTIVE - LIST OF CANDIDATES PROVISIONALLY SELECTED (NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
