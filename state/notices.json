@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-28T10:43:58.463927+00:00",
+  "last_run_timestamp": "2026-12-28T11:35:26.208594+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4451,
+    "total_recorded_notices": 4452,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
@@ -44575,6 +44575,16 @@
       "published_date": null,
       "fingerprint": "78714daf56f712a470467109c142c4e4f3948714c84e123f40d28dce1032a532",
       "first_seen": "2026-12-28T10:41:15.689992+00:00",
+      "delivered": true
+    },
+    "55b7e1dc9ff32b80b9e64486a56e70b4342de9703959449e596e287d607fac83": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Report on Trend and Progress of Banking in India 2025-26",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+      "published_date": "Dec 28, 2026",
+      "fingerprint": "55b7e1dc9ff32b80b9e64486a56e70b4342de9703959449e596e287d607fac83",
+      "first_seen": "2026-12-28T11:31:32.033084+00:00",
       "delivered": true
     }
   },
