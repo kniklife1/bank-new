@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-28T11:53:53.527841+00:00",
+  "last_run_timestamp": "2026-12-28T12:14:50.628963+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4455,
-    "last_run_new_notices": 2,
-    "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
-    "last_run_fetched_ok": 18
+    "total_recorded_notices": 4460,
+    "last_run_new_notices": 0,
+    "last_run_errors": 6,
+    "last_run_extraction_ok": 17,
+    "last_run_fetched_ok": 17
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44618,6 +44618,56 @@
       "first_seen": "2026-12-28T11:51:21.002472+00:00",
       "delivered": true,
       "content": "TRADE FINANCE OFFICER IBG (TFO-IBG) MMGS II - LIST OF CANDIDATES PROVISIONALLY SELECTED(NEW)"
+    },
+    "ee3a7b8b20036dae81935f579aad8fb99e03437529fbc105735116c4766d0086": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+      "published_date": "Dec 28, 2026",
+      "fingerprint": "ee3a7b8b20036dae81935f579aad8fb99e03437529fbc105735116c4766d0086",
+      "first_seen": "2026-12-28T12:11:06.787925+00:00",
+      "delivered": true
+    },
+    "7958e857cf8002289862f553454f94ea05be8bd38abf048e42629ba7a1da960e": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+      "published_date": "Dec 28, 2026",
+      "fingerprint": "7958e857cf8002289862f553454f94ea05be8bd38abf048e42629ba7a1da960e",
+      "first_seen": "2026-12-28T12:11:06.788063+00:00",
+      "delivered": true
+    },
+    "266be954bc7b999ac8f29aa0f8439390524821d135fcf2bf3fe446872886e6d0": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64267",
+      "published_date": null,
+      "fingerprint": "266be954bc7b999ac8f29aa0f8439390524821d135fcf2bf3fe446872886e6d0",
+      "first_seen": "2026-12-28T12:11:06.788233+00:00",
+      "delivered": true
+    },
+    "4fc76077fa7d404d8161442817765f41c79eea3d76d1b28896bd3688eb4823a7": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64268",
+      "published_date": null,
+      "fingerprint": "4fc76077fa7d404d8161442817765f41c79eea3d76d1b28896bd3688eb4823a7",
+      "first_seen": "2026-12-28T12:11:06.788400+00:00",
+      "delivered": true
+    },
+    "c3570136b47a6e4961d2d6ef4d60a625556f45757c8cf4bbe6c85c34783946e8": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64269",
+      "published_date": null,
+      "fingerprint": "c3570136b47a6e4961d2d6ef4d60a625556f45757c8cf4bbe6c85c34783946e8",
+      "first_seen": "2026-12-28T12:11:06.788562+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
