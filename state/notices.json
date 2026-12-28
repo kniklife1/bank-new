@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-26T07:36:34.500388+00:00",
+  "last_run_timestamp": "2026-12-28T04:54:57.103874+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4446,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4447,
+    "last_run_new_notices": 1,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
@@ -44524,6 +44524,16 @@
       "published_date": "Dec 24, 2026",
       "fingerprint": "3c0864082c023daf8c86814505bba34c8973de8e48d72218c805927da126ed93",
       "first_seen": "2026-12-26T07:31:27.534161+00:00",
+      "delivered": true
+    },
+    "fce53f04e1cdeab8ef030d5c16913cfb9a17d9025f4e1ccb3f64ebe1d0113bce": {
+      "website_id": "rbi-opportunities",
+      "org_name": "RBI Opportunities",
+      "title": "Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata",
+      "url": "https://opportunities.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5269",
+      "published_date": "Dec 28, 2026",
+      "fingerprint": "fce53f04e1cdeab8ef030d5c16913cfb9a17d9025f4e1ccb3f64ebe1d0113bce",
+      "first_seen": "2026-12-28T04:51:06.094866+00:00",
       "delivered": true
     }
   },
