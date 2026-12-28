@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-28T04:54:57.103874+00:00",
+  "last_run_timestamp": "2026-12-28T05:54:07.013359+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4447,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4448,
+    "last_run_new_notices": 0,
     "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
+    "last_run_extraction_ok": 17,
     "last_run_fetched_ok": 18
   },
   "notices": {
@@ -44534,6 +44534,16 @@
       "published_date": "Dec 28, 2026",
       "fingerprint": "fce53f04e1cdeab8ef030d5c16913cfb9a17d9025f4e1ccb3f64ebe1d0113bce",
       "first_seen": "2026-12-28T04:51:06.094866+00:00",
+      "delivered": true
+    },
+    "350aeb621581e8c6ade77101f0db8b4f6669d348cd01331c62473b2a823289f9": {
+      "website_id": "sidbi",
+      "org_name": "SIDBI",
+      "title": "Indian MSMEs At The Next Frontier: Scaling Capabilities, Competitiveness And Growth",
+      "url": "https://www.sidbi.in/uploads/publicationreport/SIDBI_Annual_MSME_Report_2025_26_Final.pdf",
+      "published_date": null,
+      "fingerprint": "350aeb621581e8c6ade77101f0db8b4f6669d348cd01331c62473b2a823289f9",
+      "first_seen": "2026-12-28T05:51:10.147012+00:00",
       "delivered": true
     }
   },
