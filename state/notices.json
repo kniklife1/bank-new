@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-28T11:35:26.208594+00:00",
+  "last_run_timestamp": "2026-12-28T11:53:53.527841+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4452,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4455,
+    "last_run_new_notices": 2,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
@@ -44586,6 +44586,38 @@
       "fingerprint": "55b7e1dc9ff32b80b9e64486a56e70b4342de9703959449e596e287d607fac83",
       "first_seen": "2026-12-28T11:31:32.033084+00:00",
       "delivered": true
+    },
+    "83417d382d53d4012d18bbb22ccf448586607e2b6f573d7285713b4fa633beb0": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+      "published_date": "Dec 28, 2026",
+      "fingerprint": "83417d382d53d4012d18bbb22ccf448586607e2b6f573d7285713b4fa633beb0",
+      "first_seen": "2026-12-28T11:51:23.077913+00:00",
+      "delivered": true
+    },
+    "70279be332f4436dc393563e5a6cb4a75656547c6204ff2e163c3cb944bbe3c2": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "TRADE FINANCE OFFICER IBG (TFO-IBG) JMGS I - LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/sco_15_AM_SELECT+list_28122026.pdf/1084b981-d405-0a6b-969c-98f6d13e67ae?t=1798457669941",
+      "published_date": "28-12-2026",
+      "fingerprint": "70279be332f4436dc393563e5a6cb4a75656547c6204ff2e163c3cb944bbe3c2",
+      "first_seen": "2026-12-28T11:51:21.002319+00:00",
+      "delivered": true,
+      "content": "TRADE FINANCE OFFICER IBG (TFO-IBG) JMGS I - LIST OF CANDIDATES PROVISIONALLY SELECTED(NEW)"
+    },
+    "07f104f1037797769290b709780a84a3f5c48cba5d44f1dc6f338b46a33e2c1c": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "TRADE FINANCE OFFICER IBG (TFO-IBG) MMGS II - LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/sco_15_DM_SELECT+list_28122026.pdf/f34673ba-6e87-1187-d7c8-c9d7588ee57e?t=1798457696701",
+      "published_date": "28-12-2026",
+      "fingerprint": "07f104f1037797769290b709780a84a3f5c48cba5d44f1dc6f338b46a33e2c1c",
+      "first_seen": "2026-12-28T11:51:21.002472+00:00",
+      "delivered": true,
+      "content": "TRADE FINANCE OFFICER IBG (TFO-IBG) MMGS II - LIST OF CANDIDATES PROVISIONALLY SELECTED(NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
