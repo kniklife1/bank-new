@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-28T12:14:50.628963+00:00",
+  "last_run_timestamp": "2026-12-28T17:45:03.301628+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4460,
+    "total_recorded_notices": 4462,
     "last_run_new_notices": 0,
-    "last_run_errors": 6,
-    "last_run_extraction_ok": 17,
-    "last_run_fetched_ok": 17
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44667,6 +44667,26 @@
       "published_date": null,
       "fingerprint": "c3570136b47a6e4961d2d6ef4d60a625556f45757c8cf4bbe6c85c34783946e8",
       "first_seen": "2026-12-28T12:11:06.788562+00:00",
+      "delivered": true
+    },
+    "27e9c20acbc087bd5b24e8241b9de63a2035fa3d13a28c73645bfba2f012a668": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "INSTRUCTIONS TO CANDIDATES PROVISIONALLY SHORTLISTED FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5",
+      "url": "https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/Instructions to candidates for Pre-Employment Medical Examination (Contingency List 5) - Assistant RE 2024.pdf",
+      "published_date": null,
+      "fingerprint": "27e9c20acbc087bd5b24e8241b9de63a2035fa3d13a28c73645bfba2f012a668",
+      "first_seen": "2026-12-28T17:44:53.396625+00:00",
+      "delivered": true
+    },
+    "3da9550af4cbfc71c2b806065c67fe914ff312ad9f8f5be24f30900fbd7c7371": {
+      "website_id": "niacl",
+      "org_name": "New India Assurance (NIACL)",
+      "title": "STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - CONTINGENCY LIST 5",
+      "url": "https://www.newindia.co.in/portal/readMore/assets/docs/recruitment/ASSISTANT RECRUITMENT EXERCISE - 2024/STATE-WISE LIST OF PROVISIONALLY SHORTLISTED CANDIDATES (CONTINGENCY LIST 5) FOR PRE-EMPLOYMENT MEDICAL EXAMINATION - ASSISTANT RE 2024.pdf",
+      "published_date": null,
+      "fingerprint": "3da9550af4cbfc71c2b806065c67fe914ff312ad9f8f5be24f30900fbd7c7371",
+      "first_seen": "2026-12-28T17:44:53.396835+00:00",
       "delivered": true
     }
   },
