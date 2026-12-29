@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-29T11:35:17.395644+00:00",
+  "last_run_timestamp": "2026-12-29T11:54:55.251041+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4475,
+    "total_recorded_notices": 4477,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
@@ -44819,6 +44819,26 @@
       "published_date": "Dec 29, 2026",
       "fingerprint": "d64b5ade72a358dfc08b49f1efd05340b394e5ea1fac59925cb0f7cba3323f46",
       "first_seen": "2026-12-29T11:31:33.579251+00:00",
+      "delivered": true
+    },
+    "4fd5801ea275c05beb603474b76a61549c8f13e14155c15cb3c967adb0633be9": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+      "published_date": "Dec 29, 2026",
+      "fingerprint": "4fd5801ea275c05beb603474b76a61549c8f13e14155c15cb3c967adb0633be9",
+      "first_seen": "2026-12-29T11:51:08.339649+00:00",
+      "delivered": true
+    },
+    "090e717f7bd6417d95211e69a5e6ba92651aeb6a311b00b1d2ba2fe51447f7dc": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13814&Mode=0",
+      "published_date": null,
+      "fingerprint": "090e717f7bd6417d95211e69a5e6ba92651aeb6a311b00b1d2ba2fe51447f7dc",
+      "first_seen": "2026-12-29T11:51:09.041769+00:00",
       "delivered": true
     }
   },
