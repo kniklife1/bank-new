@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-29T11:54:55.251041+00:00",
+  "last_run_timestamp": "2026-12-29T13:46:26.366457+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4477,
+    "total_recorded_notices": 4481,
     "last_run_new_notices": 0,
-    "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
-    "last_run_fetched_ok": 18
+    "last_run_errors": 6,
+    "last_run_extraction_ok": 17,
+    "last_run_fetched_ok": 17
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -44839,6 +44839,46 @@
       "published_date": null,
       "fingerprint": "090e717f7bd6417d95211e69a5e6ba92651aeb6a311b00b1d2ba2fe51447f7dc",
       "first_seen": "2026-12-29T11:51:09.041769+00:00",
+      "delivered": true
+    },
+    "70dac31c4ca08b1045735ce603d88f228c3dc113839bb8532ae09c89c248088c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+      "published_date": "Dec 29, 2026",
+      "fingerprint": "70dac31c4ca08b1045735ce603d88f228c3dc113839bb8532ae09c89c248088c",
+      "first_seen": "2026-12-29T13:41:07.324804+00:00",
+      "delivered": true
+    },
+    "069edf76a759f22b4361e75a03e19a2f89fad4c72ec17f6fc12ddebe0ef67eb1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+      "published_date": "Dec 29, 2026",
+      "fingerprint": "069edf76a759f22b4361e75a03e19a2f89fad4c72ec17f6fc12ddebe0ef67eb1",
+      "first_seen": "2026-12-29T13:41:07.325081+00:00",
+      "delivered": true
+    },
+    "51d9f7aaaf17594373224126d70cf88b3dbc92370bbdab51ec369eff57683c4f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64280",
+      "published_date": "Dec 29, 2026",
+      "fingerprint": "51d9f7aaaf17594373224126d70cf88b3dbc92370bbdab51ec369eff57683c4f",
+      "first_seen": "2026-12-29T13:41:07.325323+00:00",
+      "delivered": true
+    },
+    "a2b52825f5d79104c8b50b8f6c71878d2a479fbfdfc5c97289178d4375949f06": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64279",
+      "published_date": null,
+      "fingerprint": "a2b52825f5d79104c8b50b8f6c71878d2a479fbfdfc5c97289178d4375949f06",
+      "first_seen": "2026-12-29T13:41:07.325560+00:00",
       "delivered": true
     }
   },
