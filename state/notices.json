@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-29T09:36:00.220262+00:00",
+  "last_run_timestamp": "2026-12-29T10:35:29.820995+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4465,
+    "total_recorded_notices": 4467,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
-    "last_run_extraction_ok": 17,
+    "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
   },
   "notices": {
@@ -44719,6 +44719,26 @@
       "published_date": "Dec 29, 2026",
       "fingerprint": "1e53332577f71f34ba59fa7f924de7e61242741d7aec45fd1e2ffa04ff71ffbe",
       "first_seen": "2026-12-29T09:31:27.802262+00:00",
+      "delivered": true
+    },
+    "7d884b7674ecb563605c6e93af0b4a4ea977174aba3b7d941646b1be445e9db6": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+      "published_date": "Dec 29, 2026",
+      "fingerprint": "7d884b7674ecb563605c6e93af0b4a4ea977174aba3b7d941646b1be445e9db6",
+      "first_seen": "2026-12-29T10:31:31.789271+00:00",
+      "delivered": true
+    },
+    "9345c8a497928b8173cbf11baad16f30a2f950a0e08e8baa0ec6ce8f7ae257bf": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13810&Mode=0",
+      "published_date": "Dec 29, 2026",
+      "fingerprint": "9345c8a497928b8173cbf11baad16f30a2f950a0e08e8baa0ec6ce8f7ae257bf",
+      "first_seen": "2026-12-29T10:31:32.339521+00:00",
       "delivered": true
     }
   },
