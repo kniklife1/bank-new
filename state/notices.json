@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-28T17:45:03.301628+00:00",
+  "last_run_timestamp": "2026-12-29T09:06:11.846010+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4462,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4464,
+    "last_run_new_notices": 2,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
@@ -44688,6 +44688,28 @@
       "fingerprint": "3da9550af4cbfc71c2b806065c67fe914ff312ad9f8f5be24f30900fbd7c7371",
       "first_seen": "2026-12-28T17:44:53.396835+00:00",
       "delivered": true
+    },
+    "d6626365bfa65736b9c3c78a4e0b7f0f7b75d4ea24ed2b1933e4d41f5d4c9c11": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "DGM (RISK AND OPERATIONAL ANALYTICS)/ DGM (DATA ENGINEERING MODEL APPLICATION DEVELOPMENT AND AI OPS) – INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_DGM.pdf/55ee1710-c506-821e-85e7-8ae24934b0a6?t=1798532825218",
+      "published_date": null,
+      "fingerprint": "d6626365bfa65736b9c3c78a4e0b7f0f7b75d4ea24ed2b1933e4d41f5d4c9c11",
+      "first_seen": "2026-12-29T09:01:46.702183+00:00",
+      "delivered": true,
+      "content": "DGM (RISK AND OPERATIONAL ANALYTICS)/ DGM (DATA ENGINEERING MODEL APPLICATION DEVELOPMENT AND AI OPS) – INTERVIEW SCHEDULE(NEW)"
+    },
+    "45ed1b995ae2c709ebfce6056ed977f68d61e15f75834c05cc0593515aa33726": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "GM & CHIEF AI OFFICER - LIST OF CANDIDATES PROVISIONALLY SELECTED",
+      "url": "https://sbi.co.in/documents/77530/57941334/29122026_SCO_30_GM_Select+list.pdf/28d7a16c-bd0f-07a1-9bc2-9c3567d64c33?t=1798532863291",
+      "published_date": "29-12-2026",
+      "fingerprint": "45ed1b995ae2c709ebfce6056ed977f68d61e15f75834c05cc0593515aa33726",
+      "first_seen": "2026-12-29T09:01:46.702408+00:00",
+      "delivered": true,
+      "content": "GM & CHIEF AI OFFICER - LIST OF CANDIDATES PROVISIONALLY SELECTED (NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
