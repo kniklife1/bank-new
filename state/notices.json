@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-29T09:06:11.846010+00:00",
+  "last_run_timestamp": "2026-12-29T09:36:00.220262+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4464,
-    "last_run_new_notices": 2,
+    "total_recorded_notices": 4465,
+    "last_run_new_notices": 0,
     "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
+    "last_run_extraction_ok": 17,
     "last_run_fetched_ok": 18
   },
   "notices": {
@@ -44710,6 +44710,16 @@
       "first_seen": "2026-12-29T09:01:46.702408+00:00",
       "delivered": true,
       "content": "GM & CHIEF AI OFFICER - LIST OF CANDIDATES PROVISIONALLY SELECTED (NEW)"
+    },
+    "1e53332577f71f34ba59fa7f924de7e61242741d7aec45fd1e2ffa04ff71ffbe": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13809&Mode=0",
+      "published_date": "Dec 29, 2026",
+      "fingerprint": "1e53332577f71f34ba59fa7f924de7e61242741d7aec45fd1e2ffa04ff71ffbe",
+      "first_seen": "2026-12-29T09:31:27.802262+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
