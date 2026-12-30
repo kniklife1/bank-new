@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-30T10:36:06.208532+00:00",
+  "last_run_timestamp": "2026-12-30T10:45:01.937988+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4486,
+    "total_recorded_notices": 4487,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
@@ -44931,6 +44931,16 @@
       "published_date": "Dec 30, 2026",
       "fingerprint": "e8099324c79e49c4d79962f5849931b7671d63ac6bea3ad9e92472a20a5ad484",
       "first_seen": "2026-12-30T10:31:29.549468+00:00",
+      "delivered": true
+    },
+    "2792ede35f3b29527d7a36ac68357c13b042799df4f21793b415c0a5f20dd579": {
+      "website_id": "idbi-bank",
+      "org_name": "IDBI Bank",
+      "title": "Business Lite Current Account",
+      "url": "https://www.idbi.bank.in/business-lite-current-account.aspx",
+      "published_date": null,
+      "fingerprint": "2792ede35f3b29527d7a36ac68357c13b042799df4f21793b415c0a5f20dd579",
+      "first_seen": "2026-12-30T10:44:16.696996+00:00",
       "delivered": true
     }
   },
