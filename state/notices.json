@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-30T05:35:05.946394+00:00",
+  "last_run_timestamp": "2026-12-30T05:54:46.507431+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4484,
+    "total_recorded_notices": 4485,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
@@ -44911,6 +44911,17 @@
       "first_seen": "2026-12-30T05:31:34.584375+00:00",
       "delivered": true,
       "content": "30/12/2026new Request for Proposal (RFP) for Procurement of Windows Server 2016 Standard ESU Licenses at National Housing Bank (Bid Number: GEM/2026/B/8442559) Size:- 104.02 KBFile Name:- GeM-Bidding-10360722.pdf English File Download"
+    },
+    "bb5007d37ecd0f6b19b69cd42227d6d232fb55c93ef624f156388fbf11fbd9c7": {
+      "website_id": "nhb",
+      "org_name": "National Housing Bank (NHB)",
+      "title": "Pre-Bid Meeting Link Notice - Procurement of Windows Server 2016 Standard ESU Licenses at National Housing Bank (Bid No.: GEM/2026/B/8442559)",
+      "url": "https://www.nhb.org.in/wp-content/uploads/2026/12/English.pdf",
+      "published_date": null,
+      "fingerprint": "bb5007d37ecd0f6b19b69cd42227d6d232fb55c93ef624f156388fbf11fbd9c7",
+      "first_seen": "2026-12-30T05:51:13.934195+00:00",
+      "delivered": true,
+      "content": "30/12/2026new Pre-Bid Meeting Link Notice - Procurement of Windows Server 2016 Standard ESU Licenses at National Housing Bank (Bid No.: GEM/2026/B/8442559) Size:- 253.40 KBFile Name:- English.pdf English File Download"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
