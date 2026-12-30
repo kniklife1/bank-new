@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-30T10:45:01.937988+00:00",
+  "last_run_timestamp": "2026-12-30T12:45:05.258606+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4487,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4488,
+    "last_run_new_notices": 1,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
@@ -44941,6 +44941,16 @@
       "published_date": null,
       "fingerprint": "2792ede35f3b29527d7a36ac68357c13b042799df4f21793b415c0a5f20dd579",
       "first_seen": "2026-12-30T10:44:16.696996+00:00",
+      "delivered": true
+    },
+    "ff7fc67c5e7e9dd44bc309ea5f99149edac0fa33d4dc10d8b2289c19b66fd770": {
+      "website_id": "indian-bank",
+      "org_name": "Indian Bank",
+      "title": "Policy on Appointment of Statutory Central Auditors (SCAs) including the revised LFAR format for 2026-27 and onwards.",
+      "url": "https://indianbank.bank.in/documents/d/guest/policy-on-appointment-of-statutory-central-auditors_2026_27_board",
+      "published_date": null,
+      "fingerprint": "ff7fc67c5e7e9dd44bc309ea5f99149edac0fa33d4dc10d8b2289c19b66fd770",
+      "first_seen": "2026-12-30T12:42:33.717360+00:00",
       "delivered": true
     }
   },
