@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-31T11:35:31.461333+00:00",
+  "last_run_timestamp": "2026-12-31T12:05:41.422035+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4496,
+    "total_recorded_notices": 4498,
     "last_run_new_notices": 0,
-    "last_run_errors": 6,
-    "last_run_extraction_ok": 17,
-    "last_run_fetched_ok": 17
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -45031,6 +45031,26 @@
       "published_date": "Dec 31, 2026",
       "fingerprint": "330834d260c1e15b2227efa24bd304112f281a8fa053fccc08a999497d6e0427",
       "first_seen": "2026-12-31T11:31:22.406727+00:00",
+      "delivered": true
+    },
+    "8781cdebd545acabd05f8b2269a3d88210ed29df582b9869923fa38e2ec0f892": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Monthly Data on India’s International Trade in Services for the Month of November 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64299",
+      "published_date": "Dec 31, 2026",
+      "fingerprint": "8781cdebd545acabd05f8b2269a3d88210ed29df582b9869923fa38e2ec0f892",
+      "first_seen": "2026-12-31T12:01:40.819900+00:00",
+      "delivered": true
+    },
+    "fcf0dca950e2ba2f6d6f3fb916a0234d148d34bf1c28ef8936c01728cab84125": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "India’s International Investment Position (IIP), September 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64300",
+      "published_date": "Dec 31, 2026",
+      "fingerprint": "fcf0dca950e2ba2f6d6f3fb916a0234d148d34bf1c28ef8936c01728cab84125",
+      "first_seen": "2026-12-31T12:01:40.820053+00:00",
       "delivered": true
     }
   },
