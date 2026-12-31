@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-31T09:25:10.118185+00:00",
+  "last_run_timestamp": "2026-12-31T11:35:31.461333+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4494,
+    "total_recorded_notices": 4496,
     "last_run_new_notices": 0,
-    "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
-    "last_run_fetched_ok": 18
+    "last_run_errors": 6,
+    "last_run_extraction_ok": 17,
+    "last_run_fetched_ok": 17
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -45011,6 +45011,26 @@
       "published_date": "Dec 31, 2026",
       "fingerprint": "c2cc9a476a17a2955008f280a2b6e68e40edb0586f662338c9f7460463ebc3b3",
       "first_seen": "2026-12-31T09:21:12.611604+00:00",
+      "delivered": true
+    },
+    "be37998ba91c21fbc089014ea8ee218d016e9a7fac26f05b24cd005997a9df6d": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Sectoral Deployment of Bank Credit – November 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64297",
+      "published_date": "Dec 31, 2026",
+      "fingerprint": "be37998ba91c21fbc089014ea8ee218d016e9a7fac26f05b24cd005997a9df6d",
+      "first_seen": "2026-12-31T11:31:22.406623+00:00",
+      "delivered": true
+    },
+    "330834d260c1e15b2227efa24bd304112f281a8fa053fccc08a999497d6e0427": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Sectoral Deployment of Credit by NBFC – November 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64298",
+      "published_date": "Dec 31, 2026",
+      "fingerprint": "330834d260c1e15b2227efa24bd304112f281a8fa053fccc08a999497d6e0427",
+      "first_seen": "2026-12-31T11:31:22.406727+00:00",
       "delivered": true
     }
   },
