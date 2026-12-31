@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_run_timestamp": "2026-12-31T12:45:05.970948+00:00",
+  "last_run_timestamp": "2026-12-31T20:53:56.828429+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4502,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4504,
+    "last_run_new_notices": 2,
     "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
+    "last_run_extraction_ok": 17,
     "last_run_fetched_ok": 18
   },
   "notices": {
@@ -45092,6 +45092,27 @@
       "fingerprint": "24632ff84bc2a96c9729c3d72cf31b915b5b9b1ddbaaa8becdf7e623484bd259",
       "first_seen": "2026-12-31T12:41:03.759774+00:00",
       "delivered": true
+    },
+    "e55afb71d674afedaabaf9f33f971414bfe76730cd86a84da6c50129e7f6d1fa": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Interviews, Governor’s Desk",
+      "url": "https://www.rbi.org.in/speech-and-media/media-interactions-with-shri-sanjay-malhotra",
+      "published_date": null,
+      "fingerprint": "e55afb71d674afedaabaf9f33f971414bfe76730cd86a84da6c50129e7f6d1fa",
+      "first_seen": "2026-12-31T20:51:00.186622+00:00",
+      "delivered": true
+    },
+    "fd12a518cc8aee53f218b3bba79e349fa92313e64dadc60493c55e7fc0f36933": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Notifications, Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal, December 31, 2026",
+      "url": "https://www.rbi.org.in/notifications/centralized-digital-repository-legacy-fc-gpr-filings-firms-portal-645726",
+      "published_date": "December 31, 2026",
+      "fingerprint": "fd12a518cc8aee53f218b3bba79e349fa92313e64dadc60493c55e7fc0f36933",
+      "first_seen": "2026-12-31T20:51:00.186997+00:00",
+      "delivered": true,
+      "content": "Notifications|December 31, 2026Notifications, Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal, December 31, 2026"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
