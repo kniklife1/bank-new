@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-01T04:34:36.319414+00:00",
+  "last_run_timestamp": "2027-01-01T05:14:53.037930+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4506,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4539,
+    "last_run_new_notices": 0,
     "last_run_errors": 7,
     "last_run_extraction_ok": 16,
     "last_run_fetched_ok": 16
@@ -45134,6 +45134,347 @@
       "fingerprint": "b052ae44b6b644c83452986804b5cc0d5979252704f3c155f7093193f96083ee",
       "first_seen": "2027-01-01T04:31:42.816711+00:00",
       "delivered": true
+    },
+    "f03319583fedf298e0a3d2a5d944f72c937f070b61a258e764b3059b3a22a48d": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Classic Website",
+      "url": "https://web.rbi.org.in/",
+      "published_date": null,
+      "fingerprint": "f03319583fedf298e0a3d2a5d944f72c937f070b61a258e764b3059b3a22a48d",
+      "first_seen": "2027-01-01T05:11:18.304025+00:00",
+      "delivered": true
+    },
+    "12c14ab567c17cd0622f447d565e0893068870a34b3ad71189ed02b3ce5a1d5c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "हिन्दी",
+      "url": "https://www.rbi.org.in/hi/press-releases",
+      "published_date": null,
+      "fingerprint": "12c14ab567c17cd0622f447d565e0893068870a34b3ad71189ed02b3ce5a1d5c",
+      "first_seen": "2027-01-01T05:11:18.304117+00:00",
+      "delivered": true
+    },
+    "69e2b34bd521b46c320a27f2de1c5c197277e4fd0bdced984d5ca46ec58c73d6": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Complaint Management System",
+      "url": "https://cms.rbi.org.in/cms/indexpage.html#eng",
+      "published_date": null,
+      "fingerprint": "69e2b34bd521b46c320a27f2de1c5c197277e4fd0bdced984d5ca46ec58c73d6",
+      "first_seen": "2027-01-01T05:11:18.304657+00:00",
+      "delivered": true
+    },
+    "4a128ba58e205ac2f5cab6b7aed60a764d7bb898d611d57f4744cc342fadda3c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Mobile Aided Note Identifier",
+      "url": "https://www.rbi.org.in/functions/currency-management/mani",
+      "published_date": null,
+      "fingerprint": "4a128ba58e205ac2f5cab6b7aed60a764d7bb898d611d57f4744cc342fadda3c",
+      "first_seen": "2027-01-01T05:11:18.304747+00:00",
+      "delivered": true
+    },
+    "32e6112b11ea4999e99a604b8e6e6bd759db2d09cc522b0229a2157d4e053ed1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Digital Lending Apps Deployed",
+      "url": "https://data.rbi.org.in/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=ARfEgy.WNSVIvFfvSIVmBCw",
+      "published_date": null,
+      "fingerprint": "32e6112b11ea4999e99a604b8e6e6bd759db2d09cc522b0229a2157d4e053ed1",
+      "first_seen": "2027-01-01T05:11:18.305207+00:00",
+      "delivered": true
+    },
+    "a1bb68fd37589fbc5805703ce709067ac18c0d20e7ad8c860fb4ea7d880c3da2": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBI Regulated Entities",
+      "url": "https://www.rbi.org.in/regulated-entities",
+      "published_date": null,
+      "fingerprint": "a1bb68fd37589fbc5805703ce709067ac18c0d20e7ad8c860fb4ea7d880c3da2",
+      "first_seen": "2027-01-01T05:11:18.305364+00:00",
+      "delivered": true
+    },
+    "1064c1f6cc0e61aa6de7bc5f4d28eafedfca857ab15e01c53054d02426007306": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Connect 2 Regulate",
+      "url": "https://www.rbi.org.in/regulatory-hub/connect-2-regulate",
+      "published_date": null,
+      "fingerprint": "1064c1f6cc0e61aa6de7bc5f4d28eafedfca857ab15e01c53054d02426007306",
+      "first_seen": "2027-01-01T05:11:18.305517+00:00",
+      "delivered": true
+    },
+    "f7e9e0f80ffb46f91e95b2528415f621d0f5494ab7282d5c2541773bcfd3b6f3": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Indian Currency",
+      "url": "https://indiancurrency.rbi.org.in",
+      "published_date": null,
+      "fingerprint": "f7e9e0f80ffb46f91e95b2528415f621d0f5494ab7282d5c2541773bcfd3b6f3",
+      "first_seen": "2027-01-01T05:11:18.305661+00:00",
+      "delivered": true
+    },
+    "d9c0379948841d5ae9d19f3fa716d8fbf9d6edb5e86cd0427633f32fad3eee1f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Data Definitions",
+      "url": "https://www.rbi.org.in/regulatory-reporting/data-definitions",
+      "published_date": null,
+      "fingerprint": "d9c0379948841d5ae9d19f3fa716d8fbf9d6edb5e86cd0427633f32fad3eee1f",
+      "first_seen": "2027-01-01T05:11:18.306433+00:00",
+      "delivered": true
+    },
+    "d1f2dda88b605e908ec8c263d2ef9dfc07111d2cf2db53134722d3777b956367": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Validation and Taxonomy",
+      "url": "https://www.rbi.org.in/regulatory-reporting/validation-rules-taxonomy-of-returns",
+      "published_date": null,
+      "fingerprint": "d1f2dda88b605e908ec8c263d2ef9dfc07111d2cf2db53134722d3777b956367",
+      "first_seen": "2027-01-01T05:11:18.306520+00:00",
+      "delivered": true
+    },
+    "142f416cd652e1a54bab72b4252693bc522f2e1d2af9981ca3ab68626061c3b1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Reporting Portals",
+      "url": "https://www.rbi.org.in/regulatory-reporting/list-of-rbi-reporting-portals",
+      "published_date": null,
+      "fingerprint": "142f416cd652e1a54bab72b4252693bc522f2e1d2af9981ca3ab68626061c3b1",
+      "first_seen": "2027-01-01T05:11:18.306590+00:00",
+      "delivered": true
+    },
+    "2e5a8f45820559178547cdb70f089a2bddb4d7ee95caa5a9472f54312f657c6e": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Sources of Information",
+      "url": "https://www.rbi.org.in/about-us/sources-of-information",
+      "published_date": null,
+      "fingerprint": "2e5a8f45820559178547cdb70f089a2bddb4d7ee95caa5a9472f54312f657c6e",
+      "first_seen": "2027-01-01T05:11:18.307097+00:00",
+      "delivered": true
+    },
+    "28fb0a98886c731e3960f35853ae433737c213db660abc58a59b8b1096040b37": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RBIDATA Mobile App",
+      "url": "https://www.rbi.org.in/rbidata",
+      "published_date": null,
+      "fingerprint": "28fb0a98886c731e3960f35853ae433737c213db660abc58a59b8b1096040b37",
+      "first_seen": "2027-01-01T05:11:18.307704+00:00",
+      "delivered": true
+    },
+    "7359aab5210cdd6fafad95f3ec7fb1ff6d51809e888a02a09541dafd8bf666fc": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PDF(329KB)Download PDF, 329 KB, Review of Ways and Means Advances to State Governments, December 31, 2026, opens in a new tab",
+      "url": "https://media.rbi.org.in/press-releases/2027-01/pr18244208cce766a44035a3757d3c9dfecc07.pdf",
+      "published_date": "December 31, 2026",
+      "fingerprint": "7359aab5210cdd6fafad95f3ec7fb1ff6d51809e888a02a09541dafd8bf666fc",
+      "first_seen": "2027-01-01T05:11:18.317102+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Review of Ways and Means Advances to State GovernmentsPDF(329KB)Download PDF, 329 KB, Review of Ways and Means Advances to State Governments, December 31, 2026, opens in a new tab"
+    },
+    "c9fe6dae4dba181383e3b382d66b19b5f7b4006245bff1a076e0e23c487e7433": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "December 31, 2026, Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra",
+      "url": "https://www.rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-beed-district-central-co-operative-bank-ltd-maharashtra-645740",
+      "published_date": "December 31, 2026",
+      "fingerprint": "c9fe6dae4dba181383e3b382d66b19b5f7b4006245bff1a076e0e23c487e7433",
+      "first_seen": "2027-01-01T05:11:18.317508+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., MaharashtraPDF(283KB)Download PDF, 283 KB, Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra, December 31, 2026, opens in a new tab"
+    },
+    "8d53d7bfe221f105fc1958436d37ec3c5e986444030099a2dc33a3ca76d5e0cb": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PDF(283KB)Download PDF, 283 KB, Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra, December 31, 2026, opens in a new tab",
+      "url": "https://media.rbi.org.in/press-releases/2026-12/press-release-beed-district-central-co-operative-bank-ltd.pdf",
+      "published_date": "December 31, 2026",
+      "fingerprint": "8d53d7bfe221f105fc1958436d37ec3c5e986444030099a2dc33a3ca76d5e0cb",
+      "first_seen": "2027-01-01T05:11:18.317960+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., MaharashtraPDF(283KB)Download PDF, 283 KB, Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra, December 31, 2026, opens in a new tab"
+    },
+    "230137e4f04073cb396930685ebb7bd26670d1970168219187e31eaad2d83380": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "December 31, 2026, Data on India’s Invisibles for Second Quarter (July-SeptemberJuly September) of 2026-272026 2027",
+      "url": "https://www.rbi.org.in/press-releases/data-indias-invisibles-second-quarter-july-september-2026-27-645758",
+      "published_date": "December 31, 2026",
+      "fingerprint": "230137e4f04073cb396930685ebb7bd26670d1970168219187e31eaad2d83380",
+      "first_seen": "2027-01-01T05:11:18.318377+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Data on India’s Invisibles for Second Quarter (July-SeptemberJuly September) of 2026-272026 2027PDF(258KB)Download PDF, 258 KB, Data on India’s Invisibles for Second Quarter (July to September) of 2026 to 2027, December 31, 2026, opens in a new tab"
+    },
+    "4cd390f3b7b2f4c1e90f3a4dddb52c90757c4280fe41b43ac2daf533a5851e79": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PDF(258KB)Download PDF, 258 KB, Data on India’s Invisibles for Second Quarter (July to September) of 2026 to 2027, December 31, 2026, opens in a new tab",
+      "url": "https://media.rbi.org.in/press-releases/2027-01/pr18253caa216f445247dab8730dc208ce99b2.pdf",
+      "published_date": "December 31, 2026",
+      "fingerprint": "4cd390f3b7b2f4c1e90f3a4dddb52c90757c4280fe41b43ac2daf533a5851e79",
+      "first_seen": "2027-01-01T05:11:18.318812+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Data on India’s Invisibles for Second Quarter (July-SeptemberJuly September) of 2026-272026 2027PDF(258KB)Download PDF, 258 KB, Data on India’s Invisibles for Second Quarter (July to September) of 2026 to 2027, December 31, 2026, opens in a new tab"
+    },
+    "f5ac3f0816807c205f730ba925ee66683c62a2d601ca4ca00fbeddcede6c0b82": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "December 31, 2026, Cross-border and FX services, – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "url": "https://www.rbi.org.in/press-releases/cross-border-and-fx-services-structured-customer-service-interface-mechanism-reserve-bank-india-rbi-645724",
+      "published_date": "December 31, 2026",
+      "fingerprint": "f5ac3f0816807c205f730ba925ee66683c62a2d601ca4ca00fbeddcede6c0b82",
+      "first_seen": "2027-01-01T05:11:18.319267+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Cross-border and FX services, – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)PDF(91KB)Download PDF, 91 KB, Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI), December 31, 2026, opens in a new tab"
+    },
+    "d40f2f12d22489ed7de36e8e72de5e2ed277f5f5530c4a534336f255a7fb61db": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PDF(91KB)Download PDF, 91 KB, Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI), December 31, 2026, opens in a new tab",
+      "url": "https://media.rbi.org.in/press-releases/2026-12/sgb-press-release-final-redemption-january-01-2027_0.pdf",
+      "published_date": "December 31, 2026",
+      "fingerprint": "d40f2f12d22489ed7de36e8e72de5e2ed277f5f5530c4a534336f255a7fb61db",
+      "first_seen": "2027-01-01T05:11:18.319756+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Cross-border and FX services, – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)PDF(91KB)Download PDF, 91 KB, Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI), December 31, 2026, opens in a new tab"
+    },
+    "8c75513a228e342c4808c5139177ee04ccd1a7772c5b68364c3585c66ad428b9": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "December 31, 2026, Lending and Deposit Rates of Scheduled Commercial Banks, – December 2026",
+      "url": "https://www.rbi.org.in/press-releases/lending-and-deposit-rates-scheduled-commercial-banks-december-2026-645746",
+      "published_date": "December 31, 2026",
+      "fingerprint": "8c75513a228e342c4808c5139177ee04ccd1a7772c5b68364c3585c66ad428b9",
+      "first_seen": "2027-01-01T05:11:18.320011+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Lending and Deposit Rates of Scheduled Commercial Banks, – December 2026"
+    },
+    "d3761e7be2c73f48a9d5769c92dda294f159816df764c05ad5d8b81ee53c8d3e": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "December 31, 2026, Monthly Data on India’s International Trade in Services for the Month of November 2026",
+      "url": "https://www.rbi.org.in/press-releases/monthly-data-indias-international-trade-services-month-november-2026-645745",
+      "published_date": "December 31, 2026",
+      "fingerprint": "d3761e7be2c73f48a9d5769c92dda294f159816df764c05ad5d8b81ee53c8d3e",
+      "first_seen": "2027-01-01T05:11:18.320450+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Monthly Data on India’s International Trade in Services for the Month of November 2026PDF(128KB)Download PDF, 128 KB, Monthly Data on India’s International Trade in Services for the Month of November 2026, December 31, 2026, opens in a new tab"
+    },
+    "c1a379c06907180b25e01c613086baceaa9a0a15c20f39e06bbb3e109a5bd13a": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PDF(128KB)Download PDF, 128 KB, Monthly Data on India’s International Trade in Services for the Month of November 2026, December 31, 2026, opens in a new tab",
+      "url": "https://media.rbi.org.in/press-releases/2027-01/press-release-international-trade-in-services-november-2026-002.pdf",
+      "published_date": "December 31, 2026",
+      "fingerprint": "c1a379c06907180b25e01c613086baceaa9a0a15c20f39e06bbb3e109a5bd13a",
+      "first_seen": "2027-01-01T05:11:18.320881+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Monthly Data on India’s International Trade in Services for the Month of November 2026PDF(128KB)Download PDF, 128 KB, Monthly Data on India’s International Trade in Services for the Month of November 2026, December 31, 2026, opens in a new tab"
+    },
+    "d27e83dedfccd3efcf65dd7ddadd84d79e0f861fc52b1727c36d2406e36e8c1a": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Next page",
+      "url": "https://www.rbi.org.in/press-releases?page=2",
+      "published_date": null,
+      "fingerprint": "d27e83dedfccd3efcf65dd7ddadd84d79e0f861fc52b1727c36d2406e36e8c1a",
+      "first_seen": "2027-01-01T05:11:18.321060+00:00",
+      "delivered": true
+    },
+    "e566d5f0832885bbe1efefdd7b89c2f0513f2c7c1548f7ae04bea9787bbaee6b": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "RSS opens in a new tab",
+      "url": "https://www.rbi.org.in/rss",
+      "published_date": null,
+      "fingerprint": "e566d5f0832885bbe1efefdd7b89c2f0513f2c7c1548f7ae04bea9787bbaee6b",
+      "first_seen": "2027-01-01T05:11:18.321899+00:00",
+      "delivered": true
+    },
+    "9d530647de4fd9de7836eb0bf9b02b29169445bcfb37c3241bf32ba732b86568": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "YouTube opens in a new tab",
+      "url": "https://www.youtube.com/channel/UCIfCOl43tunZVNYafeC4RQA",
+      "published_date": null,
+      "fingerprint": "9d530647de4fd9de7836eb0bf9b02b29169445bcfb37c3241bf32ba732b86568",
+      "first_seen": "2027-01-01T05:11:18.321986+00:00",
+      "delivered": true
+    },
+    "bfcdab00303d302f09fb334387b53152b5f80f665f22ac05dab2a95ae0b0a6d3": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "X opens in a new tab",
+      "url": "https://twitter.com/RBI",
+      "published_date": null,
+      "fingerprint": "bfcdab00303d302f09fb334387b53152b5f80f665f22ac05dab2a95ae0b0a6d3",
+      "first_seen": "2027-01-01T05:11:18.322064+00:00",
+      "delivered": true
+    },
+    "a661ebd02066e343f1290c2c3010845f1a0017c0cc013cbf3f4dd7bb43ef6992": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Instagram opens in a new tab",
+      "url": "https://instagram.com/reservebankofindia",
+      "published_date": null,
+      "fingerprint": "a661ebd02066e343f1290c2c3010845f1a0017c0cc013cbf3f4dd7bb43ef6992",
+      "first_seen": "2027-01-01T05:11:18.322148+00:00",
+      "delivered": true
+    },
+    "9b25e433d14fd2cf50ad8bf4789eda503e8c933f92a1c624efea7f062e4af747": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Facebook opens in a new tab",
+      "url": "https://www.facebook.com/RBIsays",
+      "published_date": null,
+      "fingerprint": "9b25e433d14fd2cf50ad8bf4789eda503e8c933f92a1c624efea7f062e4af747",
+      "first_seen": "2027-01-01T05:11:18.322234+00:00",
+      "delivered": true
+    },
+    "14474e043a1c74040bd9bcc33a3a6b886eea2e50fdd41b97c58fbdf88e6eec5a": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "LinkedIn opens in a new tab",
+      "url": "https://www.linkedin.com/company/reservebankofindia",
+      "published_date": null,
+      "fingerprint": "14474e043a1c74040bd9bcc33a3a6b886eea2e50fdd41b97c58fbdf88e6eec5a",
+      "first_seen": "2027-01-01T05:11:18.322313+00:00",
+      "delivered": true
+    },
+    "c9d77eb128370834b9ae7aabb9e09f0f427907f06a8b3d43d8c4ba40cc5c7fc4": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Website Information Manager",
+      "url": "https://www.rbi.org.in/web-information-manager",
+      "published_date": null,
+      "fingerprint": "c9d77eb128370834b9ae7aabb9e09f0f427907f06a8b3d43d8c4ba40cc5c7fc4",
+      "first_seen": "2027-01-01T05:11:18.322488+00:00",
+      "delivered": true
+    },
+    "701ee59bd91514b9df6b9c3673bf8927f7df5a776164e9bfdf2946181f6597bf": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "india.gov.in — National Portal of India opens in a new tab",
+      "url": "https://www.india.gov.in/",
+      "published_date": null,
+      "fingerprint": "701ee59bd91514b9df6b9c3673bf8927f7df5a776164e9bfdf2946181f6597bf",
+      "first_seen": "2027-01-01T05:11:18.322714+00:00",
+      "delivered": true
+    },
+    "9122d49e5775ad2f8d95d857a1c9748f2f32e7f17484405917adee8acb83b5ad": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Search the website",
+      "url": "https://www.rbi.org.in/search",
+      "published_date": null,
+      "fingerprint": "9122d49e5775ad2f8d95d857a1c9748f2f32e7f17484405917adee8acb83b5ad",
+      "first_seen": "2027-01-01T05:11:59.002041+00:00",
+      "delivered": true,
+      "content": "Search the website for what you were trying to find."
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
