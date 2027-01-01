@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-01T12:24:02.890817+00:00",
+  "last_run_timestamp": "2027-01-01T12:34:27.378588+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4545,
-    "last_run_new_notices": 1,
+    "total_recorded_notices": 4547,
+    "last_run_new_notices": 2,
     "last_run_errors": 5,
     "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
@@ -45538,6 +45538,28 @@
       "fingerprint": "9ab42f4a262f2cb2110b753164fc18012ecf2cecd93922259a46209f28528b68",
       "first_seen": "2027-01-01T12:21:04.357737+00:00",
       "delivered": true
+    },
+    "ceae25d3438b08a5974376fef245414a408d2e23f7b2beb1a881ae3221ae3be5": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "DGM (AI Governance and Compliance)- INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_DGM+%281%29.pdf/72489a5a-5397-02fe-b021-39a9c2d669ac?t=1798804196171",
+      "published_date": null,
+      "fingerprint": "ceae25d3438b08a5974376fef245414a408d2e23f7b2beb1a881ae3221ae3be5",
+      "first_seen": "2027-01-01T12:31:19.862407+00:00",
+      "delivered": true,
+      "content": "DGM (AI Governance and Compliance)- INTERVIEW SCHEDULE (NEW)"
+    },
+    "ccba866d0d08a906b4b83ee9084af1fe395eac267590c03124a7b86beb30837b": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "Enterprise AI Architect AND AI Solution Architect -INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_AI_SOL.pdf/0fad90ed-621f-e798-d1fe-857f50b18948?t=1798804215493",
+      "published_date": null,
+      "fingerprint": "ccba866d0d08a906b4b83ee9084af1fe395eac267590c03124a7b86beb30837b",
+      "first_seen": "2027-01-01T12:31:19.862643+00:00",
+      "delivered": true,
+      "content": "Enterprise AI Architect AND AI Solution Architect -INTERVIEW SCHEDULE (NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
