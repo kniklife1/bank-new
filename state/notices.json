@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-01T00:44:50.501735+00:00",
+  "last_run_timestamp": "2027-01-01T04:34:36.319414+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4505,
-    "last_run_new_notices": 0,
+    "total_recorded_notices": 4506,
+    "last_run_new_notices": 1,
     "last_run_errors": 7,
     "last_run_extraction_ok": 16,
     "last_run_fetched_ok": 16
@@ -45124,6 +45124,16 @@
       "first_seen": "2027-01-01T00:41:56.304722+00:00",
       "delivered": true,
       "content": "Press Releases|December 31, 2026Press Releases, Review of Ways and Means Advances to State Governments, December 31, 2026"
+    },
+    "b052ae44b6b644c83452986804b5cc0d5979252704f3c155f7093193f96083ee": {
+      "website_id": "rbi-opportunities",
+      "org_name": "RBI Opportunities",
+      "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
+      "url": "https://opportunities.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5273",
+      "published_date": "Jan 01, 2027",
+      "fingerprint": "b052ae44b6b644c83452986804b5cc0d5979252704f3c155f7093193f96083ee",
+      "first_seen": "2027-01-01T04:31:42.816711+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
