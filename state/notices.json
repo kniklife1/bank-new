@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-01T05:54:03.116903+00:00",
+  "last_run_timestamp": "2027-01-01T06:05:29.589464+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4540,
+    "total_recorded_notices": 4542,
     "last_run_new_notices": 0,
     "last_run_errors": 7,
     "last_run_extraction_ok": 16,
@@ -45486,6 +45486,28 @@
       "first_seen": "2027-01-01T05:51:10.366627+00:00",
       "delivered": true,
       "content": "December 31, 2026 December 31, 2026, Cross-border and FX services, – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)PDF(320KB)Download PDF, 320 KB, Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI), December 31, 2026, opens in a new tab"
+    },
+    "1fae40db066b08b08b53c74d3b52b2de69208ffe0af35793e1613e581a83a22d": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "December 31, 2026, India’s International Investment Position (IIP), September 2026",
+      "url": "https://www.rbi.org.in/press-releases/indias-international-investment-position-iip-september-2026-645763",
+      "published_date": "December 31, 2026",
+      "fingerprint": "1fae40db066b08b08b53c74d3b52b2de69208ffe0af35793e1613e581a83a22d",
+      "first_seen": "2027-01-01T06:02:27.208577+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, India’s International Investment Position (IIP), September 2026PDF(273KB)Download PDF, 273 KB, India’s International Investment Position (IIP), September 2026, December 31, 2026, opens in a new tab"
+    },
+    "bc9f9719a679b7a81f8bf0eb3a7a67d9fd52a9fd577fdd3c1267f09e9e5c6bd5": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PDF(273KB)Download PDF, 273 KB, India’s International Investment Position (IIP), September 2026, December 31, 2026, opens in a new tab",
+      "url": "https://media.rbi.org.in/press-releases/2027-01/indias-international-investment-position-iip-september-2026-003.pdf",
+      "published_date": "December 31, 2026",
+      "fingerprint": "bc9f9719a679b7a81f8bf0eb3a7a67d9fd52a9fd577fdd3c1267f09e9e5c6bd5",
+      "first_seen": "2027-01-01T06:02:27.208911+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, India’s International Investment Position (IIP), September 2026PDF(273KB)Download PDF, 273 KB, India’s International Investment Position (IIP), September 2026, December 31, 2026, opens in a new tab"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
