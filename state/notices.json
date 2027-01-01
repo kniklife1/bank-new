@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-01T05:14:53.037930+00:00",
+  "last_run_timestamp": "2027-01-01T05:54:03.116903+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4539,
+    "total_recorded_notices": 4540,
     "last_run_new_notices": 0,
     "last_run_errors": 7,
     "last_run_extraction_ok": 16,
@@ -45475,6 +45475,17 @@
       "first_seen": "2027-01-01T05:11:59.002041+00:00",
       "delivered": true,
       "content": "Search the website for what you were trying to find."
+    },
+    "c10ecc76d58290f9477108506939ecc734294c1844b331dc352f43545b5a176a": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PDF(320KB)Download PDF, 320 KB, Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI), December 31, 2026, opens in a new tab",
+      "url": "https://media.rbi.org.in/press-releases/2027-01/pr1816d27df5f7a740474fa6c1909097aa947c_0.pdf",
+      "published_date": "December 31, 2026",
+      "fingerprint": "c10ecc76d58290f9477108506939ecc734294c1844b331dc352f43545b5a176a",
+      "first_seen": "2027-01-01T05:51:10.366627+00:00",
+      "delivered": true,
+      "content": "December 31, 2026 December 31, 2026, Cross-border and FX services, – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)PDF(320KB)Download PDF, 320 KB, Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI), December 31, 2026, opens in a new tab"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
