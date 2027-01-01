@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-01T06:05:29.589464+00:00",
+  "last_run_timestamp": "2027-01-01T11:53:47.543898+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4542,
+    "total_recorded_notices": 4544,
     "last_run_new_notices": 0,
-    "last_run_errors": 7,
-    "last_run_extraction_ok": 16,
-    "last_run_fetched_ok": 16
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -45508,6 +45508,26 @@
       "first_seen": "2027-01-01T06:02:27.208911+00:00",
       "delivered": true,
       "content": "December 31, 2026 December 31, 2026, India’s International Investment Position (IIP), September 2026PDF(273KB)Download PDF, 273 KB, India’s International Investment Position (IIP), September 2026, December 31, 2026, opens in a new tab"
+    },
+    "1105c876695814e0b8125ac80e1103299aaffdfb8ecbd7b3ab7d541feb956899": {
+      "website_id": "idbi-bank",
+      "org_name": "IDBI Bank",
+      "title": "Udaan Current Account",
+      "url": "https://www.idbi.bank.in/udaan-current-account.aspx",
+      "published_date": null,
+      "fingerprint": "1105c876695814e0b8125ac80e1103299aaffdfb8ecbd7b3ab7d541feb956899",
+      "first_seen": "2027-01-01T11:52:59.084113+00:00",
+      "delivered": true
+    },
+    "338f86aad4fc9e420a3a383d0d8da068ee25f8eb4a851483dcf836e0212ae14c": {
+      "website_id": "idbi-bank",
+      "org_name": "IDBI Bank",
+      "title": "Exchange Earners Foreign Currency Account",
+      "url": "https://www.idbi.bank.in/exchange-earners-foreign-currency-account.aspx",
+      "published_date": null,
+      "fingerprint": "338f86aad4fc9e420a3a383d0d8da068ee25f8eb4a851483dcf836e0212ae14c",
+      "first_seen": "2027-01-01T11:52:59.084190+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
