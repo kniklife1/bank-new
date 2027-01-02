@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-02T08:24:07.830515+00:00",
+  "last_run_timestamp": "2027-01-02T09:04:59.429507+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4580,
+    "total_recorded_notices": 4581,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 17,
@@ -45898,6 +45898,17 @@
       "first_seen": "2027-01-02T08:20:58.256113+00:00",
       "delivered": true,
       "content": "Press Releases|January 01, 2027Press Releases, Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026, January 01, 2027"
+    },
+    "d966653453c8662413bf6b81f1b7aac526995ef6ad328a38c6f6a635af61010c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Weekly Statistical Supplement, Reserve Bank of India-Liabilities and Assets, January 01, 2027",
+      "url": "https://www.rbi.org.in/publications/weekly-statistical-supplement/monthly-issues/reserve-bank-india-liabilities-and-assets-1-january-2027-645778",
+      "published_date": "January 01, 2027",
+      "fingerprint": "d966653453c8662413bf6b81f1b7aac526995ef6ad328a38c6f6a635af61010c",
+      "first_seen": "2027-01-02T09:01:56.016345+00:00",
+      "delivered": true,
+      "content": "Weekly Statistical Supplement|January 01, 2027Weekly Statistical Supplement, Reserve Bank of India-Liabilities and Assets, January 01, 2027"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
