@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-02T06:25:15.135596+00:00",
+  "last_run_timestamp": "2027-01-02T07:54:09.743028+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4578,
+    "total_recorded_notices": 4579,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
+    "last_run_extraction_ok": 17,
     "last_run_fetched_ok": 18
   },
   "notices": {
@@ -45876,6 +45876,17 @@
       "first_seen": "2027-01-02T06:22:35.644303+00:00",
       "delivered": true,
       "content": "Press Releases|January 01, 2027Press Releases, Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas Foreign Currency Borrowings (OFCBs) under Reserve Bank’s Swap facility, January 01, 2027"
+    },
+    "eba729f3f260ddbca14ebc6fb571cc728d6d75a4d9a26a9dd7f9cda76debed3f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Podcasts, RBI Podcast: From Paisa to Policy | Understanding Deposit Insurance, January 01, 2027",
+      "url": "https://www.rbi.org.in/speech-and-media/podcasts/rbi-podcast-paisa-policy-understanding-deposit-insurance-645761",
+      "published_date": "January 01, 2027",
+      "fingerprint": "eba729f3f260ddbca14ebc6fb571cc728d6d75a4d9a26a9dd7f9cda76debed3f",
+      "first_seen": "2027-01-02T07:51:04.717601+00:00",
+      "delivered": true,
+      "content": "Podcasts|January 01, 2027Podcasts, RBI Podcast: From Paisa to Policy | Understanding Deposit Insurance, January 01, 2027"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
