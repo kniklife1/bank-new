@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-02T07:54:09.743028+00:00",
+  "last_run_timestamp": "2027-01-02T08:24:07.830515+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4579,
+    "total_recorded_notices": 4580,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
     "last_run_extraction_ok": 17,
@@ -45887,6 +45887,17 @@
       "first_seen": "2027-01-02T07:51:04.717601+00:00",
       "delivered": true,
       "content": "Podcasts|January 01, 2027Podcasts, RBI Podcast: From Paisa to Policy | Understanding Deposit Insurance, January 01, 2027"
+    },
+    "cf9a6b56ea4d50ceedad906b5546e1de4d947cdddc37813ec040dad46485ada2": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/processing-applications-received-under-citizens-charter-status-december-31-2026-645803",
+      "published_date": "December 31, 2026",
+      "fingerprint": "cf9a6b56ea4d50ceedad906b5546e1de4d947cdddc37813ec040dad46485ada2",
+      "first_seen": "2027-01-02T08:20:58.256113+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026, January 01, 2027"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
