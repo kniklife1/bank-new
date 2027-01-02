@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-01T12:34:27.378588+00:00",
+  "last_run_timestamp": "2027-01-02T04:14:41.863547+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4547,
-    "last_run_new_notices": 2,
-    "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
-    "last_run_fetched_ok": 18
+    "total_recorded_notices": 4577,
+    "last_run_new_notices": 0,
+    "last_run_errors": 6,
+    "last_run_extraction_ok": 17,
+    "last_run_fetched_ok": 17
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -45560,6 +45560,311 @@
       "first_seen": "2027-01-01T12:31:19.862643+00:00",
       "delivered": true,
       "content": "Enterprise AI Architect AND AI Solution Architect -INTERVIEW SCHEDULE (NEW)"
+    },
+    "00d421afc7612631b73d298ec418cf90ed5a2441db6553e967cdc6e9ad3e960f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "PRAVAAHFile applications (opens in a new tab)",
+      "url": "https://pravaah.rbi.org.in/pravaah/#/",
+      "published_date": null,
+      "fingerprint": "00d421afc7612631b73d298ec418cf90ed5a2441db6553e967cdc6e9ad3e960f",
+      "first_seen": "2027-01-02T04:11:06.095713+00:00",
+      "delivered": true
+    },
+    "0f3ac5820a52e31d25be9d726373084d5773e07e83e5a61b5c7b7ea04d307224": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Retail DirectInvest in G-secs (opens in a new tab)",
+      "url": "https://rbiretaildirect.org.in",
+      "published_date": null,
+      "fingerprint": "0f3ac5820a52e31d25be9d726373084d5773e07e83e5a61b5c7b7ea04d307224",
+      "first_seen": "2027-01-02T04:11:06.095829+00:00",
+      "delivered": true
+    },
+    "2449812780ed81001a76ecb5861f7f47c7a33ebf9777bcd8af011a28a1fb7fe8": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "SachetReport financial fraud (opens in a new tab)",
+      "url": "https://sachet.rbi.org.in/sachet/home",
+      "published_date": null,
+      "fingerprint": "2449812780ed81001a76ecb5861f7f47c7a33ebf9777bcd8af011a28a1fb7fe8",
+      "first_seen": "2027-01-02T04:11:06.095936+00:00",
+      "delivered": true
+    },
+    "63770282b1a4f2d85384865d98090468ffa95a0ce93e24c642003a1a49bc533c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "UDGAMSearch Unclaimed Deposits (opens in a new tab)",
+      "url": "https://udgam.rbi.org.in",
+      "published_date": null,
+      "fingerprint": "63770282b1a4f2d85384865d98090468ffa95a0ce93e24c642003a1a49bc533c",
+      "first_seen": "2027-01-02T04:11:06.096040+00:00",
+      "delivered": true
+    },
+    "aa68c3a2fa6af86f184e3a245a8d157366f0574efe80921aec41af999c6d4c40": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "BiennialView Biennial Publications",
+      "url": "https://www.rbi.org.in/publications/biennial",
+      "published_date": null,
+      "fingerprint": "aa68c3a2fa6af86f184e3a245a8d157366f0574efe80921aec41af999c6d4c40",
+      "first_seen": "2027-01-02T04:11:06.096134+00:00",
+      "delivered": true
+    },
+    "aea861f1b9829ca6d88377c9ecfd9c6c1a310946c7b8ce9cc3e3b4b6cdcd3cf6": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "AnnualView Annual Publications",
+      "url": "https://www.rbi.org.in/publications/annual",
+      "published_date": null,
+      "fingerprint": "aea861f1b9829ca6d88377c9ecfd9c6c1a310946c7b8ce9cc3e3b4b6cdcd3cf6",
+      "first_seen": "2027-01-02T04:11:06.096215+00:00",
+      "delivered": true
+    },
+    "c725433ba77e9d600f6161feedf2883233becc6b9e35e09db12d187fd755bd5f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Half-YearlyView Half-yearly Publications",
+      "url": "https://www.rbi.org.in/publications/half-yearly",
+      "published_date": null,
+      "fingerprint": "c725433ba77e9d600f6161feedf2883233becc6b9e35e09db12d187fd755bd5f",
+      "first_seen": "2027-01-02T04:11:06.096320+00:00",
+      "delivered": true
+    },
+    "9d3874df51371f2af8d0d443345a69867c84b0f38e8a08b2355a43ca19c010b1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "QuarterlyView Quarterly Publications",
+      "url": "https://www.rbi.org.in/publications/quarterly",
+      "published_date": null,
+      "fingerprint": "9d3874df51371f2af8d0d443345a69867c84b0f38e8a08b2355a43ca19c010b1",
+      "first_seen": "2027-01-02T04:11:06.096406+00:00",
+      "delivered": true
+    },
+    "395ee3ecb8a6e0a5248565cd169e595746ad96f8dd9b88842ba7fb8e10f6dc09": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Bi-monthlyView Bi-monthly Publications",
+      "url": "https://www.rbi.org.in/publications/bi-monthly",
+      "published_date": null,
+      "fingerprint": "395ee3ecb8a6e0a5248565cd169e595746ad96f8dd9b88842ba7fb8e10f6dc09",
+      "first_seen": "2027-01-02T04:11:06.096495+00:00",
+      "delivered": true
+    },
+    "05639634883ec3725588aa4f03e0a7074b239a8ae822ca75a0b9db8e87225d11": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "MonthlyView Monthly Publications",
+      "url": "https://www.rbi.org.in/publications/monthly",
+      "published_date": null,
+      "fingerprint": "05639634883ec3725588aa4f03e0a7074b239a8ae822ca75a0b9db8e87225d11",
+      "first_seen": "2027-01-02T04:11:06.096576+00:00",
+      "delivered": true
+    },
+    "1858ce249ac4301b1d2e4b6beb9140061d5d59380a3fea2829d031e41b61063a": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "WeeklyView Weekly Publications",
+      "url": "https://www.rbi.org.in/publications/weekly",
+      "published_date": null,
+      "fingerprint": "1858ce249ac4301b1d2e4b6beb9140061d5d59380a3fea2829d031e41b61063a",
+      "first_seen": "2027-01-02T04:11:06.096653+00:00",
+      "delivered": true
+    },
+    "e0cd412e498531fafafa60597979d8b6b205ec891b91641bba0b3322cdea8c0e": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "OccasionalView Occasional Publications",
+      "url": "https://www.rbi.org.in/publications/occasional",
+      "published_date": null,
+      "fingerprint": "e0cd412e498531fafafa60597979d8b6b205ec891b91641bba0b3322cdea8c0e",
+      "first_seen": "2027-01-02T04:11:06.096738+00:00",
+      "delivered": true
+    },
+    "3b4cb2cce31b51f41c04fc6dbe6344b2688c781bee4f5b7925aab9bd30411525": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "ReportsBrowse all reports",
+      "url": "https://www.rbi.org.in/publications/reports",
+      "published_date": null,
+      "fingerprint": "3b4cb2cce31b51f41c04fc6dbe6344b2688c781bee4f5b7925aab9bd30411525",
+      "first_seen": "2027-01-02T04:11:06.096811+00:00",
+      "delivered": true
+    },
+    "161a696bca835903b58e83a116a196775d62e8234bafdc3aac604cfbd4e6e669": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Working PapersLatest Research Papers",
+      "url": "https://www.rbi.org.in/publications/working-papers",
+      "published_date": null,
+      "fingerprint": "161a696bca835903b58e83a116a196775d62e8234bafdc3aac604cfbd4e6e669",
+      "first_seen": "2027-01-02T04:11:06.096907+00:00",
+      "delivered": true
+    },
+    "8ebbf34089d469ca626d0af22324d77b66174be1adf71c214fd2e55685efa11f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "A Supervisory Perspective on Innovation, Resilience and Public Trust - Keynote Address by Shri Swaminathan J, Deputy Governor, Reserve Bank of India, at the Microsoft Asia Financial Services AI Innovation and Regulatory Summit in Singapore on November 20,December 06, 2026",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches/supervisory-perspective-innovation-resilience-and-public-trust-keynote-address-shri-swaminathan-j-deputy-governor-reserve-bank-india-microsoft-asia-financial-services-ai-innovation-and-regulatory-summit-singapore-644405",
+      "published_date": "December 06, 2026",
+      "fingerprint": "8ebbf34089d469ca626d0af22324d77b66174be1adf71c214fd2e55685efa11f",
+      "first_seen": "2027-01-02T04:11:06.097634+00:00",
+      "delivered": true
+    },
+    "921f086460a889ee9bad731253a2ab14e05987fcd51c6df09df628e7e6d0cb67": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "India’s Debt Markets: Shaping the Next Chapter - Address by Shri Rohit Jain, Deputy Governor, Reserve Bank of India, at the FIMMDA Connect Event in Mumbai on December 1, 2026December 02, 2026",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches/indias-debt-markets-shaping-next-chapter-address-shri-rohit-jain-deputy-governor-reserve-bank-india-fimmda-connect-event-mumbai-december-1-2026-1594",
+      "published_date": "december-1-2026",
+      "fingerprint": "921f086460a889ee9bad731253a2ab14e05987fcd51c6df09df628e7e6d0cb67",
+      "first_seen": "2027-01-02T04:11:06.097963+00:00",
+      "delivered": true
+    },
+    "d737659fcfd810610908deb19abd309cdf1d668b30c90b32caaf40cf5dd763a1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026November 27, 2026",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches/msmes-catalysts-building-resilient-and-inclusive-economy-address-shri-sanjay-malhotra-governor-sme-finance-investment-summit-november-27-2026-1593",
+      "published_date": "november-27-2026",
+      "fingerprint": "d737659fcfd810610908deb19abd309cdf1d668b30c90b32caaf40cf5dd763a1",
+      "first_seen": "2027-01-02T04:11:06.098321+00:00",
+      "delivered": true
+    },
+    "955d015617efdb9a3e40cb87b519722e4121f7036d3b387e65565680696d1f6c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Rebasing the Key Macro Series: From Better Measurement to Better Policy<sup>1</sup> - Inaugural Address by Dr. Poonam Gupta, Deputy Governor, at the ‘Data Users Conference on the new series of GDP, CPI and IIP’, Organised by the Ministry of Statistics and Programme Implementation (MoSPI) in Mumbai on November 23, 2026November 23, 2026",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches/rebasing-key-macro-series-better-measurement-better-policy1-inaugural-address-dr-poonam-gupta-deputy-governor-data-users-conference-new-series-gdp-cpi-and-iip-organised-ministry-statistics-and-programme-1591",
+      "published_date": null,
+      "fingerprint": "955d015617efdb9a3e40cb87b519722e4121f7036d3b387e65565680696d1f6c",
+      "first_seen": "2027-01-02T04:11:06.098954+00:00",
+      "delivered": true
+    },
+    "4c398c9a27af5ff5a94eace8addd48a4933b61f80dacaaec8d42cbbdba05764f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "The Customer at the Centre: Building a Responsible, Resilient and Sustainable Microfinance Sector - Keynote address[1] delivered by Shri Shirish Chandra Murmu, Deputy Governor, at MFIN event in Mumbai, on November 13, 2026November 15, 2026",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches/customer-centre-building-responsible-resilient-and-sustainable-microfinance-sector-keynote-address1-delivered-shri-shirish-chandra-murmu-deputy-governor-mfin-event-mumbai-november-13-2026-1590",
+      "published_date": "november-13-2026",
+      "fingerprint": "4c398c9a27af5ff5a94eace8addd48a4933b61f80dacaaec8d42cbbdba05764f",
+      "first_seen": "2027-01-02T04:11:06.099331+00:00",
+      "delivered": true
+    },
+    "c71285feabc7f5dd4f2b55045d67d7a6155a40da2c424957f42b6e278d6a6820": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Leading Today, Building for Tomorrow - Special address by Shri Swaminathan J, Deputy Governor at the Leadership Conference of Indian Bank in Chennai on October 23, 2026November 03, 2026",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches/leading-today-building-tomorrow-special-address-shri-swaminathan-j-deputy-governor-leadership-conference-indian-bank-chennai-october-23-2026-1587",
+      "published_date": "october-23-2026",
+      "fingerprint": "c71285feabc7f5dd4f2b55045d67d7a6155a40da2c424957f42b6e278d6a6820",
+      "first_seen": "2027-01-02T04:11:06.099614+00:00",
+      "delivered": true
+    },
+    "d96f7cd35e9f21cadf6ba59a625b8bd75aa864874ee41f5f0e911bb70753c705": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Economic Resilience, Thinner Buffers, Emerging Risks Globally: Where Does India Stand?[1] - Address by Dr. Poonam Gupta, Deputy Governor, Reserve Bank of India, at the Business Standard BFSI Insight SummitOctober 28, 2026",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches/economic-resilience-thinner-buffers-emerging-risks-globally-where-india-stand1-address-dr-poonam-gupta-deputy-governor-reserve-bank-india-business-standard-bfsi-insight-summit-1586",
+      "published_date": null,
+      "fingerprint": "d96f7cd35e9f21cadf6ba59a625b8bd75aa864874ee41f5f0e911bb70753c705",
+      "first_seen": "2027-01-02T04:11:06.099938+00:00",
+      "delivered": true
+    },
+    "e5a5557527021bc4a7872b5edbad8799d9197e84002df937985fa2ceeded87a6": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Speeches, Governor’s Desk",
+      "url": "https://www.rbi.org.in/speech-and-media/speeches-by-shri-sanjay-malhotra",
+      "published_date": null,
+      "fingerprint": "e5a5557527021bc4a7872b5edbad8799d9197e84002df937985fa2ceeded87a6",
+      "first_seen": "2027-01-02T04:11:06.101121+00:00",
+      "delivered": true
+    },
+    "0b90ad3bf61a3892ea5f7f078a65619e5490c897fb3317610becf94fb54c8a07": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Governors through the years",
+      "url": "https://www.rbi.org.in/about-us/governors",
+      "published_date": null,
+      "fingerprint": "0b90ad3bf61a3892ea5f7f078a65619e5490c897fb3317610becf94fb54c8a07",
+      "first_seen": "2027-01-02T04:11:06.101315+00:00",
+      "delivered": true
+    },
+    "6dd4195bbcf2a188cfe1a2898e877891da4f03d8635aff22fb9af71c227decfc": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "View AllView All Policy Rates",
+      "url": "https://www.rbi.org.in/current-rates#PolicyRates",
+      "published_date": null,
+      "fingerprint": "6dd4195bbcf2a188cfe1a2898e877891da4f03d8635aff22fb9af71c227decfc",
+      "first_seen": "2027-01-02T04:11:06.101404+00:00",
+      "delivered": true
+    },
+    "f2fe4425b2eae63dcfa890135a23697511a1965f7701831cd28bf4ae6d2ea73c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarter January – March 2027, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/indicative-calendar-market-borrowings-state-governments-union-territories-quarter-january-march-2027-645794",
+      "published_date": "January 01, 2027",
+      "fingerprint": "f2fe4425b2eae63dcfa890135a23697511a1965f7701831cd28bf4ae6d2ea73c",
+      "first_seen": "2027-01-02T04:11:06.101774+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarter January – March 2027, January 01, 2027"
+    },
+    "f210cb77eb9980c1430fdc14717894e5f8220d8b74a5ced65f9c8394bd0b4eed": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Rate of Interest on Floating Rate Savings Bond, 2020 (Taxable) – FRSB 2020(T) for the Period January 01, 2027 – June 30, 2027, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/rate-interest-floating-rate-savings-bond-2020-taxable-frsb-2020t-period-january-01-2027-june-30-2027-645781",
+      "published_date": "January 01, 2027",
+      "fingerprint": "f210cb77eb9980c1430fdc14717894e5f8220d8b74a5ced65f9c8394bd0b4eed",
+      "first_seen": "2027-01-02T04:11:06.102555+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Rate of Interest on Floating Rate Savings Bond, 2020 (Taxable) – FRSB 2020(T) for the Period January 01, 2027 – June 30, 2027, January 01, 2027"
+    },
+    "a113738b3035837c3a97402868692b05b7973a093000301b59b5a055e4e906da": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771",
+      "published_date": "January 01, 2027",
+      "fingerprint": "a113738b3035837c3a97402868692b05b7973a093000301b59b5a055e4e906da",
+      "first_seen": "2027-01-02T04:11:06.102833+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract, January 01, 2027"
+    },
+    "c07fcca8229b866248072ba16c42c667d6c3329efff703ffcdd38d7b7637cb5f": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, RBI appoints Smt. Reeny Ajith as new Executive Director, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/rbi-appoints-smt-reeny-ajith-new-executive-director-645774",
+      "published_date": "January 01, 2027",
+      "fingerprint": "c07fcca8229b866248072ba16c42c667d6c3329efff703ffcdd38d7b7637cb5f",
+      "first_seen": "2027-01-02T04:11:06.103176+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, RBI appoints Smt. Reeny Ajith as new Executive Director, January 01, 2027"
+    },
+    "92705a1dd55f4f5bfa335499c4a840ebc71e99fbc97e124272d03b6c5b9e01e0": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Reserve Bank of India Launches Four Key Digital Initiatives, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/reserve-bank-india-launches-four-key-digital-initiatives-645779",
+      "published_date": "January 01, 2027",
+      "fingerprint": "92705a1dd55f4f5bfa335499c4a840ebc71e99fbc97e124272d03b6c5b9e01e0",
+      "first_seen": "2027-01-02T04:11:06.103411+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Reserve Bank of India Launches Four Key Digital Initiatives, January 01, 2027"
+    },
+    "4b57a968ce793400f820bcbadce8232dbc602a92ec5acd12ae468c985593ce19": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "View AllView All What’s New",
+      "url": "https://www.rbi.org.in/whats-new",
+      "published_date": null,
+      "fingerprint": "4b57a968ce793400f820bcbadce8232dbc602a92ec5acd12ae468c985593ce19",
+      "first_seen": "2027-01-02T04:11:06.103505+00:00",
+      "delivered": true
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
