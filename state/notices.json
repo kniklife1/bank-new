@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-02T13:43:51.912943+00:00",
+  "last_run_timestamp": "2027-01-02T13:55:13.613960+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4583,
+    "total_recorded_notices": 4584,
     "last_run_new_notices": 0,
-    "last_run_errors": 5,
-    "last_run_extraction_ok": 18,
-    "last_run_fetched_ok": 18
+    "last_run_errors": 6,
+    "last_run_extraction_ok": 17,
+    "last_run_fetched_ok": 17
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -45931,6 +45931,17 @@
       "first_seen": "2027-01-02T13:41:09.048778+00:00",
       "delivered": true,
       "content": "Press Releases|January 01, 2027Press Releases, Reserve Bank of India imposes monetary penalty on The Karnataka Bank Limited&nbsp;, January 01, 2027"
+    },
+    "93692662b58b33c1aa3f0b6df6be8072565c554b2a7054e9cfbfdc4d351300b7": {
+      "website_id": "sbi",
+      "org_name": "State Bank of India (SBI)",
+      "title": "VP WEALTH & AVP WEALTH – INTERVIEW SCHEDULE",
+      "url": "https://sbi.co.in/documents/77530/57941334/02012026_SCO_23_INT_SCH_VP_AVP.pdf/9832b522-e8d6-e947-071c-a1288d41c2de?t=1798895362428",
+      "published_date": "02-01-2026",
+      "fingerprint": "93692662b58b33c1aa3f0b6df6be8072565c554b2a7054e9cfbfdc4d351300b7",
+      "first_seen": "2027-01-02T13:51:16.560373+00:00",
+      "delivered": true,
+      "content": "VP WEALTH & AVP WEALTH – INTERVIEW SCHEDULE(NEW)"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
