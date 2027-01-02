@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-02T09:04:59.429507+00:00",
+  "last_run_timestamp": "2027-01-02T13:43:51.912943+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4581,
+    "total_recorded_notices": 4583,
     "last_run_new_notices": 0,
     "last_run_errors": 5,
-    "last_run_extraction_ok": 17,
+    "last_run_extraction_ok": 18,
     "last_run_fetched_ok": 18
   },
   "notices": {
@@ -45909,6 +45909,28 @@
       "first_seen": "2027-01-02T09:01:56.016345+00:00",
       "delivered": true,
       "content": "Weekly Statistical Supplement|January 01, 2027Weekly Statistical Supplement, Reserve Bank of India-Liabilities and Assets, January 01, 2027"
+    },
+    "f3db866f0d36f600b27507c5098a6650154b29a207d96e31cf88b36336e387d1": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Reserve Bank of India imposes monetary penalty on The Karnataka Bank Limited, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-karnataka-bank-limited-645818",
+      "published_date": "January 01, 2027",
+      "fingerprint": "f3db866f0d36f600b27507c5098a6650154b29a207d96e31cf88b36336e387d1",
+      "first_seen": "2027-01-02T13:41:09.048455+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Reserve Bank of India imposes monetary penalty on The Karnataka Bank Limited, January 01, 2027"
+    },
+    "d7a911a1fc41ee3e580b7e2afd9fc8de05f27af35361299d8eedff7c8d5b2fad": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Reserve Bank of India imposes monetary penalty on The Karnataka Bank Limited&nbsp;, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-karnataka-bank-limited-645817",
+      "published_date": "January 01, 2027",
+      "fingerprint": "d7a911a1fc41ee3e580b7e2afd9fc8de05f27af35361299d8eedff7c8d5b2fad",
+      "first_seen": "2027-01-02T13:41:09.048778+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Reserve Bank of India imposes monetary penalty on The Karnataka Bank Limited&nbsp;, January 01, 2027"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
