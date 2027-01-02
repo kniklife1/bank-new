@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "last_run_timestamp": "2027-01-02T04:14:41.863547+00:00",
+  "last_run_timestamp": "2027-01-02T06:25:15.135596+00:00",
   "baseline_completed": true,
   "stats": {
-    "total_recorded_notices": 4577,
+    "total_recorded_notices": 4578,
     "last_run_new_notices": 0,
-    "last_run_errors": 6,
-    "last_run_extraction_ok": 17,
-    "last_run_fetched_ok": 17
+    "last_run_errors": 5,
+    "last_run_extraction_ok": 18,
+    "last_run_fetched_ok": 18
   },
   "notices": {
     "9da63338791ba82966aef072b71411ccd5f4d258c0187d5f28ba2c5f889934c3": {
@@ -45865,6 +45865,17 @@
       "fingerprint": "4b57a968ce793400f820bcbadce8232dbc602a92ec5acd12ae468c985593ce19",
       "first_seen": "2027-01-02T04:11:06.103505+00:00",
       "delivered": true
+    },
+    "c4f32b99d6b6f598563fcf87b38803183117a36300d71f8999d670838a993c7c": {
+      "website_id": "rbi",
+      "org_name": "Reserve Bank of India (RBI)",
+      "title": "Press Releases, Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas Foreign Currency Borrowings (OFCBs) under Reserve Bank’s Swap facility, January 01, 2027",
+      "url": "https://www.rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770",
+      "published_date": "January 01, 2027",
+      "fingerprint": "c4f32b99d6b6f598563fcf87b38803183117a36300d71f8999d670838a993c7c",
+      "first_seen": "2027-01-02T06:22:35.644303+00:00",
+      "delivered": true,
+      "content": "Press Releases|January 01, 2027Press Releases, Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas Foreign Currency Borrowings (OFCBs) under Reserve Bank’s Swap facility, January 01, 2027"
     }
   },
   "baseline_timestamp": "2026-10-18T00:00:00+00:00",
